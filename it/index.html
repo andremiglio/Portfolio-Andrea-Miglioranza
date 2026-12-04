@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Andrea Miglioranza, una mostra in sette stanze</title>
-<meta name="description" content="Portfolio di Andrea Miglioranza, studente di business che fa marketing con l’intelligenza artificiale: siti scroll-film per Extillo Gin, POP Energy e MIXCRAFT, un video di proposta commerciale e un assistente showroom per Cattelan Italia.">
+<title>Andrea Miglioranza, una mostra in otto stanze</title>
+<meta name="description" content="Portfolio di Andrea Miglioranza, studente di business che fa marketing con l’intelligenza artificiale: siti scroll-film per Extillo Gin, POP Energy e MIXCRAFT, un video di proposta commerciale e un assistente showroom per Cattelan Italia, e un agente vocale che risponde al telefono per SGD Group.">
 <meta name="theme-color" content="#fafafa">
 <link rel="canonical" href="https://www.andreamiglioranza.com/it/">
 <link rel="alternate" hreflang="en" href="https://www.andreamiglioranza.com/"><link rel="alternate" hreflang="it" href="https://www.andreamiglioranza.com/it/"><link rel="alternate" hreflang="x-default" href="https://www.andreamiglioranza.com/">
@@ -245,6 +245,34 @@ main{overflow-x:clip}
 .samples button{width:100%;text-align:left;background:color-mix(in oklch,var(--fg) 6%,transparent);border:0;border-radius:12px;padding:11px 14px;cursor:pointer;font-size:15px;transition:background .25s}
 .samples button:hover{background:color-mix(in oklch,var(--fg) 12%,transparent)}
 .samples button span{display:block;color:var(--muted);font-size:13.5px;margin-top:3px}
+.call{border-radius:18px;padding:18px 18px 14px;background:color-mix(in oklch,var(--fg) 5%,transparent);box-shadow:inset 0 0 0 1px var(--line)}
+.call-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line)}
+.call-live{display:inline-flex;align-items:center;gap:8px;color:var(--fg);font-weight:600}
+.call-live i{width:8px;height:8px;border-radius:50%;background:oklch(70% .17 150);box-shadow:0 0 0 0 oklch(70% .17 150/.6);animation:ring 1.8s infinite}
+@keyframes ring{70%{box-shadow:0 0 0 8px oklch(70% .17 150/0)}100%{box-shadow:0 0 0 0 oklch(70% .17 150/0)}}
+.call-lines{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.call-lines li{max-width:86%;padding:9px 13px;border-radius:14px;font-size:15px;line-height:1.4;transition:opacity .5s,transform .5s}
+.call-lines li b{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:2px}
+.call-lines .ag{background:color-mix(in oklch,var(--accent) 34%,transparent);border-bottom-left-radius:4px}
+.call-lines .us{justify-self:end;background:color-mix(in oklch,var(--fg) 10%,transparent);border-bottom-right-radius:4px}
+.call-lines .gap{justify-self:center;background:none;color:var(--muted);padding:0}
+.call.wait .call-lines li{opacity:0;transform:translateY(8px)}
+.call-note{margin:12px 0 0;font-size:13px;color:var(--muted)}
+.flow{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:0}
+.flow li{position:relative;padding:0 0 16px 26px}
+.flow li::before{content:"";position:absolute;left:4px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:8px;top:18px;bottom:2px;width:1px;background:var(--line)}
+.flow b{display:block;font-weight:620}
+.flow span{color:var(--muted);font-size:15px}
+.mail{max-width:640px;margin:2vh auto 5vh;border-radius:18px;padding:20px 22px;background:var(--surface);box-shadow:0 0 0 1px var(--line),0 40px 80px -50px rgba(0,0,0,.6)}
+.mail-head{border-bottom:1px solid var(--line);padding-bottom:12px}
+.mail-from{font-size:13px;color:var(--muted)}
+.mail-subj{margin:4px 0 0;font-weight:620;font-size:16px}
+.mail-alert{margin:14px 0 0;padding:9px 12px;border-radius:8px;background:oklch(62% .19 25/.22);font-weight:600;font-size:14.5px}
+.mail-sum{margin:14px 0 0;font-size:15px}
+.mail-grid{display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 12px;margin:14px 0 0;font-size:14.5px}
+.mail-grid dt{color:var(--muted)}.mail-grid dd{margin:0}
+.mail-btn{display:inline-block;margin:16px 0 0;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;font-size:14px;font-weight:600}
 
 /* Room 5: path */
 .path{list-style:none;margin:0 auto;padding:0 0 4vh;max-width:900px;position:relative}
@@ -361,11 +389,11 @@ main{overflow-x:clip}
   <div class="tr"><nav class="pill lang" aria-label="Lingua"><a href="/" lang="en" hreflang="en">EN</a><a href="/it/" lang="it" hreflang="it" aria-current="true">IT</a></nav>
   <button type="button" class="pill hurry" id="hurry" aria-haspopup="dialog" aria-controls="index"><i></i>Vai di fretta?</button></div>
 </header>
-<nav class="rail" aria-label="Stanze"><ol><li><a href="#hello" data-room="hello"><span><b>01</b>Ciao</span></a></li><li><a href="#approach" data-room="approach"><span><b>02</b>Passioni</span></a></li><li><a href="#work" data-room="work"><span><b>03</b>Progetti</span></a></li><li><a href="#assistant" data-room="assistant"><span><b>04</b>Assistente</span></a></li><li><a href="#path" data-room="path"><span><b>05</b>Percorso</span></a></li><li><a href="#tools" data-room="tools"><span><b>06</b>Strumenti</span></a></li><li><a href="#card" data-room="card"><span><b>07</b>Biglietto</span></a></li></ol></nav>
+<nav class="rail" aria-label="Stanze"><ol><li><a href="#hello" data-room="hello"><span><b>01</b>Ciao</span></a></li><li><a href="#approach" data-room="approach"><span><b>02</b>Passioni</span></a></li><li><a href="#work" data-room="work"><span><b>03</b>Progetti</span></a></li><li><a href="#assistant" data-room="assistant"><span><b>04</b>Assistente</span></a></li><li><a href="#calls" data-room="calls"><span><b>05</b>Chiamate</span></a></li><li><a href="#path" data-room="path"><span><b>06</b>Percorso</span></a></li><li><a href="#tools" data-room="tools"><span><b>07</b>Strumenti</span></a></li><li><a href="#card" data-room="card"><span><b>08</b>Biglietto</span></a></li></ol></nav>
 <div class="index" id="index" role="dialog" aria-modal="true" aria-labelledby="index-h"><div class="sheet">
   <button type="button" class="x" id="index-x">Chiudi</button>
-  <h2 id="index-h">Vai di fretta?</h2><p>Sette stanze. Vai dritto a quella che ti serve.</p>
-  <ol><li><a href="#hello"><b>01</b><span>Ciao<small>Chi sono e cosa faccio oggi</small></span></a></li><li><a href="#approach"><b>02</b><span>Passioni<small>AI, marketing, video e automazioni</small></span></a></li><li><a href="#work"><b>03</b><span>Progetti<small>Siti, animazioni e un video</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistente<small>La parte 2 della proposta Cattelan, da provare</small></span></a></li><li><a href="#path"><b>05</b><span>Percorso<small>Scuola, università, lavoro</small></span></a></li><li><a href="#tools"><b>06</b><span>Strumenti<small>Con cosa realizzo i progetti</small></span></a></li><li><a href="#card"><b>07</b><span>Biglietto<small>Contatti e un biglietto da portare via</small></span></a></li></ol>
+  <h2 id="index-h">Vai di fretta?</h2><p>Otto stanze. Vai dritto a quella che ti serve.</p>
+  <ol><li><a href="#hello"><b>01</b><span>Ciao<small>Chi sono e cosa faccio oggi</small></span></a></li><li><a href="#approach"><b>02</b><span>Passioni<small>AI, marketing, video e automazioni</small></span></a></li><li><a href="#work"><b>03</b><span>Progetti<small>Siti, animazioni e un video</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistente<small>La parte 2 della proposta Cattelan, da provare</small></span></a></li><li><a href="#calls"><b>05</b><span>Chiamate<small>Un agente vocale che risponde al telefono</small></span></a></li><li><a href="#path"><b>06</b><span>Percorso<small>Scuola, università, lavoro</small></span></a></li><li><a href="#tools"><b>07</b><span>Strumenti<small>Con cosa realizzo i progetti</small></span></a></li><li><a href="#card"><b>08</b><span>Biglietto<small>Contatti e un biglietto da portare via</small></span></a></li></ol>
 </div></div>
 <main id="main">
 
@@ -381,7 +409,7 @@ main{overflow-x:clip}
       <div class="figure" id="hang"><div class="tilt"><picture><source srcset="../img/andrea-cutout.webp" type="image/webp"><img src="../img/andrea-cutout.png" width="501" height="585" alt="Andrea Miglioranza con una t-shirt bianca, sorridente"></picture></div><span class="floor" aria-hidden="true"></span></div>
     </figure>
   </div>
-  <a class="welcome" href="#approach"><b>Benvenuto nella mia mostra.</b><span>Sette stanze, cinque opere. Scorri per entrare.</span></a>
+  <a class="welcome" href="#approach"><b>Benvenuto nella mia mostra.</b><span>Otto stanze, sei opere. Scorri per entrare.</span></a>
 </div></section>
 
 <section class="room" id="approach" data-theme="light" aria-labelledby="approach-h"><div class="wrap">
@@ -679,12 +707,72 @@ main{overflow-x:clip}
   </ol></section></div></details>
 </div></section>
 
+<section class="room" id="calls" data-theme="dark" data-bg="oklch(21% .035 250)" aria-labelledby="calls-h"><div class="wrap">
+  <div class="spot"><div class="in">
+    <small>SGD Group, disinfestazioni</small>
+    <p class="big" data-words>Nessuna chiamata persa, nemmeno alle 3 di notte.</p>
+    <p data-words>Un agente vocale che ho realizzato di mia iniziativa, lavorando lì, per automatizzare il telefono.</p>
+  </div></div>
+  <div class="talk">
+    <div class="call" id="callcard" aria-label="Esempio di chiamata tra un ristoratore e l’agente vocale">
+      <div class="call-top"><span class="call-live"><i></i>Chiamata in arrivo</span><span>SGD Group · Giulia, assistente virtuale</span></div>
+      <ol class="call-lines" lang="it">
+        <li class="ag"><b>Giulia</b>Buongiorno, ha chiamato SGD Group, sono Giulia, l’assistente virtuale. Come posso aiutarla?</li>
+        <li class="us"><b>Cliente</b>Salve, ho un ristorante a Treviso e stamattina abbiamo visto un topo in cucina.</li>
+        <li class="ag"><b>Giulia</b>Capisco, ci pensiamo noi. È già cliente SGD o ci contatta per la prima volta?</li>
+        <li class="us"><b>Cliente</b>È la prima volta.</li>
+        <li class="ag"><b>Giulia</b>Va bene. Il locale ha già un piano HACCP?</li>
+        <li class="us"><b>Cliente</b>Sì, ce l’abbiamo.</li>
+        <li class="ag"><b>Giulia</b>Perfetto. Mi dà il suo nome, l’indirizzo del ristorante e un numero di telefono?</li>
+        <li class="gap" aria-hidden="true">· · ·</li>
+        <li class="ag"><b>Giulia</b>Ho segnalato la sua richiesta come urgente. La ricontatteremo entro oggi. Grazie per aver chiamato SGD Group!</li>
+      </ol>
+      <p class="call-note">Esempio di chiamata, come la sente chi telefona</p>
+    </div>
+    <div>
+      <p class="status"><b>Prototipo di mia iniziativa</b>Realizzato lavorando in SGD Group, 2026</p>
+      <h2 id="calls-h" data-words style="margin:0;font-size:clamp(36px,4vw,60px);line-height:1;font-weight:620;letter-spacing:-.04em">Chi risponde quando nessuno può?</h2>
+      <p class="sub" data-words style="margin:14px 0 0;color:var(--muted);font-size:18px">Lavorando in SGD Group ho visto il problema da vicino: l’azienda paga annunci Google per far squillare il telefono, ma i tecnici sono fuori per gli interventi e la sera l’ufficio chiude. Ogni chiamata senza risposta è un contatto pagato e perso. Così ho creato Giulia, un prototipo che risponde a ogni chiamata, a qualsiasi ora: capisce il problema, riconosce i casi urgenti, raccoglie i dati e promette una richiamata.</p>
+      <ol class="flow" aria-label="Cosa succede dopo la chiamata">
+        <li><b>Chiamata</b><span>Il cliente parla con Giulia</span></li>
+        <li><b>Retell AI</b><span>Compila 13 campi dalla conversazione</span></li>
+        <li><b>Make</b><span>Prepara il riassunto, segnala le urgenze</span></li>
+        <li><b>Gmail</b><span>L’ufficio lo riceverebbe in pochi secondi</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="mail" aria-label="Esempio della mail che l’ufficio riceverebbe dopo una chiamata">
+    <div class="mail-head"><span class="mail-from">A: ufficio SGD Group</span><p class="mail-subj">🔴 URGENTE – Nuova chiamata SGD – roditori – Trattoria da Marco</p></div>
+    <p class="mail-alert">⚠️ RICHIESTA URGENTE – richiamare il prima possibile</p>
+    <p class="mail-sum" lang="it">Ristorante a Treviso, nuovo cliente, ha visto un topo in cucina questa mattina. Ha un piano HACCP. Disponibile per un sopralluogo oggi pomeriggio o domani mattina.</p>
+    <dl class="mail-grid" lang="it"><dt>Cliente</dt><dd>Trattoria da Marco · azienda · ristorazione</dd><dt>Servizio</dt><dd>roditori</dd><dt>Indirizzo</dt><dd>Treviso (TV)</dd><dt>Disponibilità</dt><dd>oggi pomeriggio, domani mattina</dd></dl>
+    <p class="mail-btn">▶ Ascolta la registrazione</p>
+    <p class="call-note">La mail che riceverebbe l’ufficio, con un cliente di esempio</p>
+  </div>
+  <details class="making" style="margin:0 0 6vh"><summary>Come l’ho realizzato</summary><div><div class="nums" role="list">
+    <div class="num" role="listitem"><b>24/7</b><span>chiamate con risposta, anche di notte e nel weekend</span></div>
+    <div class="num" role="listitem"><b>13</b><span>campi compilati in automatico dopo ogni chiamata</span></div>
+    <div class="num" role="listitem"><b>7</b><span>aree di servizio che l’agente distingue</span></div>
+    <div class="num" role="listitem"><b>~10¢</b><span>al minuto di conversazione</span></div>
+  </div>
+  <div class="brief"><h3>Il brief</h3><div>
+    <p>Un progetto nato di mia iniziativa. Da dipendente di SGD Group, azienda di disinfestazione e sanificazione vicino a Treviso con quasi 50 anni di storia, volevo capire quanto del lavoro quotidiano si potesse automatizzare, partendo dal telefono. Molte chiamate si somigliano: vespe sotto il tetto, un topo nella cucina di un ristorante. Spesso arrivano quando i tecnici sono fuori e nessuno può rispondere.</p>
+    <p>L’idea: un agente che non dice mai “richiami più tardi”. Distingue clienti nuovi e già attivi, aziende e privati, riconosce i casi che non possono aspettare, non dà prezzi né inventa risposte, e dice sempre di essere un’assistente virtuale.</p>
+  </div></div>
+  <section class="process" aria-labelledby="pr5"><h3 id="pr5">Il processo</h3><ol class="steps">
+    <li><h4>Studiare l’azienda</h4><p>Servizi, clienti e zona presi dal sito di SGD e da quello che vedo al lavoro.</p></li>
+    <li><h4>Il copione</h4><p>Chi chiama, di cosa ha bisogno, quali casi sono urgenti, cosa l’agente non deve mai dire.</p></li>
+    <li><h4>Voce e dati</h4><p>Una voce italiana su Retell AI e 13 campi che compila da ogni conversazione.</p></li>
+    <li><h4>Automazione</h4><p>Uno scenario Make trasforma ogni chiamata in una mail, con le urgenze segnalate nell’oggetto.</p></li>
+  </ol></section></div></details>
+</div></section>
+
 <section class="room" id="path" data-theme="light" aria-labelledby="path-h"><div class="wrap">
   <div class="door"><h2 id="path-h" data-words>Come sono arrivato qui?</h2></div>
   <ol class="path">
     <li><div class="side"><time>2021 – 2025</time><span class="logotile"><picture><source srcset="../img/hfarm-school.webp" type="image/webp"><img class="pathlogo" src="../img/hfarm-school.png" width="360" height="245" alt="Logo di H-FARM International School" loading="lazy"></picture></span></div><div><h3 data-words>H-FARM International School</h3><p data-words>International Baccalaureate, con indirizzo Business Management &amp; Economics.</p><p class="more" data-words>Progetti di business, ricerca e lavoro di squadra in una classe internazionale, dove è nato il mio interesse per imprenditorialità, strategia e innovazione.</p><figure class="pathpic"><img src="../img/diploma.jpg" width="600" height="800" alt="Andrea con toga e tocco, sorridente, il giorno del diploma" loading="lazy"><figcaption>Il giorno del diploma IB, 2025</figcaption></figure></div></li>
     <li><div class="side"><time>2025 – oggi</time><span class="logotile"><picture><source srcset="../img/hfarm-college.webp" type="image/webp"><img class="pathlogo" src="../img/hfarm-college.png" width="300" height="276" alt="Logo di H-FARM College" loading="lazy"></picture></span></div><div><h3 data-words>H-FARM College</h3><p data-words>Laurea triennale in Business Creation &amp; Entrepreneurship, secondo anno.</p><div class="years"><div class="yr"><h4>Primo anno <span>Completato</span></h4><ul><li>Mathematics for Business</li><li>Principles of Finance and Accounting</li><li>Statistics</li><li>Principles of Marketing</li><li>Principles of Economics</li><li>Management Principles</li></ul><p class="yr-sub">Corsi di approfondimento</p><ul><li>Project Management</li><li>Entrepreneurship</li></ul></div><div class="yr cur"><h4>Secondo anno <span>In corso</span></h4><ul><li>Big Data and AI in Business</li><li>Introductory Cybersecurity</li><li>Data-Driven Decision Making</li></ul><p class="yr-sub">Corso di approfondimento</p><ul><li>Data Management with Python</li></ul></div></div></div></li>
-    <li><time>2026</time><div><h3 data-words>Questo portfolio</h3><p data-words>Cinque opere fatte con l’AI, e due nuove ogni mese.</p><span class="tag">In crescita</span></div></li>
+    <li><time>2026</time><div><h3 data-words>Questo portfolio</h3><p data-words>Sei opere fatte con l’AI, e due nuove ogni mese.</p><span class="tag">In crescita</span></div></li>
   </ol>
 </div></section>
 
@@ -694,9 +782,9 @@ main{overflow-x:clip}
     <div class="tool"><h3 data-words>Idee e codice</h3><p data-words>Concept, testi, ricerca e ogni riga dei siti.</p><ul><li>Claude</li><li>Claude Code</li><li>ChatGPT</li></ul></div>
     <div class="tool"><h3 data-words>Immagini</h3><p data-words>Fotogrammi chiave e foto di prodotto.</p><ul><li>Nano Banana</li><li>Nano Banana Pro</li></ul></div>
     <div class="tool"><h3 data-words>Video</h3><p data-words>Da immagine a video, spot e montaggio finale.</p><ul><li>Seedance 2.0</li><li>Higgsfield</li><li>FFmpeg</li></ul></div>
-    <div class="tool"><h3 data-words>Suono</h3><p data-words>Sintetizzato in codice, o con licenza.</p><ul><li>Web Audio</li><li>Artlist</li></ul></div>
+    <div class="tool"><h3 data-words>Suono e voce</h3><p data-words>Sintetizzato nel codice, su licenza, o parlato da un agente.</p><ul><li>Web Audio</li><li>Artlist</li><li>Retell AI</li></ul></div>
     <div class="tool"><h3 data-words>Web</h3><p data-words>Motori di scroll, animazioni, interfacce.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Canvas</li></ul></div>
-    <div class="tool"><h3 data-words>Metodo</h3><p data-words>Come il lavoro viene pianificato e consegnato.</p><ul><li>Agile Project Management</li><li>Storyboards</li><li>Test automatici</li></ul></div>
+    <div class="tool"><h3 data-words>Metodo</h3><p data-words>Come il lavoro viene pianificato e consegnato.</p><ul><li>Agile Project Management</li><li>Storyboards</li><li>Test automatici</li><li>Automazioni Make</li></ul></div>
   </div>
 </div></section>
 
@@ -796,6 +884,14 @@ main{overflow-x:clip}
   var hang = document.getElementById('hang'); tilt(hang, hang.querySelector('.tilt'), 10);
   var card = document.getElementById('bcard'); tilt(card, card, 14);
   card.addEventListener('click', function(){ var f = card.classList.toggle('flipped'); card.setAttribute('aria-pressed', f); });
+
+  // the example call plays line by line when it comes into view
+  (function(){ var c = document.getElementById('callcard'); if (!c || reduce || !('IntersectionObserver' in window)) return;
+    var ls = [].slice.call(c.querySelectorAll('.call-lines li')); c.classList.add('wait');
+    ls.forEach(function(l){ l.style.transitionDelay = '0s'; });
+    var io = new IntersectionObserver(function(es){ if (!es[0].isIntersecting) return; io.disconnect();
+      ls.forEach(function(l, i){ l.style.transitionDelay = (i * .55) + 's'; }); c.classList.remove('wait'); }, { threshold: .35 });
+    io.observe(c); })();
 
   // quick index
   var idx = document.getElementById('index'), hb = document.getElementById('hurry');
