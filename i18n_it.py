@@ -12,7 +12,7 @@ IT = {
 "Tools": "Strumenti",
 "Card": "Biglietto",
 "Close": "Chiudi",
-"Eight rooms. Jump to the one you need.": "Otto stanze. Vai dritto a quella che ti serve.",
+"Nine rooms. Jump to the one you need.": "Nove stanze. Vai dritto a quella che ti serve.",
 "Who I am and what I do now": "Chi sono e cosa faccio oggi",
 "AI, marketing, films and automations": "AI, marketing, video e automazioni",
 "Four websites and a film": "Quattro siti e un video",
@@ -34,7 +34,7 @@ IT = {
 "Exhibit 001": "Opera 001",
 "Portrait, 2026": "Ritratto, 2026",
 "Welcome to my exhibition.": "Benvenuto nella mia mostra.",
-"Eight rooms, six works. Scroll to walk in.": "Otto stanze, sei opere. Scorri per entrare.",
+"Nine rooms, six works. Scroll to walk in.": "Nove stanze, sei opere. Scorri per entrare.",
 # room 2
 "what drives me?": "cosa mi appassiona?",
 "AI, the day it comes out": "l’AI, il giorno stesso in cui esce",
@@ -415,4 +415,6 @@ IT = {
 'Example of the email the office would receive after a call': 'Esempio della mail che l’ufficio riceverebbe dopo una chiamata',
 'The email the office would receive, with an example customer': 'La mail che riceverebbe l’ufficio, con un cliente di esempio',
 'A self-initiated project. As an employee of SGD Group, a pest control and sanitation company near Treviso with almost 50 years behind it, I wanted to see how much of the daily work could be automated, starting from the phone. Most calls are alike: wasps under the roof, a mouse in a restaurant kitchen. They often come when the technicians are out and nobody can pick up.': 'Un progetto nato di mia iniziativa. Da dipendente di SGD Group, azienda di disinfestazione e sanificazione vicino a Treviso con quasi 50 anni di storia, volevo capire quanto del lavoro quotidiano si potesse automatizzare, partendo dal telefono. Molte chiamate si somigliano: vespe sotto il tetto, un topo nella cucina di un ristorante. Spesso arrivano quando i tecnici sono fuori e nessuno può rispondere.',
+"Other work": "Altri lavori",
+"Extillo Gin, a scroll-film website": "Extillo Gin, un sito scroll-film",
 }

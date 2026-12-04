@@ -44,7 +44,7 @@ out = head + body
 
 # page-level settings
 out = out.replace('<html lang="en">', '<html lang="it">', 1)
-out = re.sub(r'<title>[^<]*</title>', '<title>Andrea Miglioranza, una mostra in otto stanze</title>', out, count=1)
+out = re.sub(r'<title>[^<]*</title>', '<title>Andrea Miglioranza, una mostra in nove stanze</title>', out, count=1)
 out = re.sub(r'<meta name="description" content="[^"]*">',
              '<meta name="description" content="Portfolio di Andrea Miglioranza, studente di business che fa marketing con l’intelligenza artificiale: siti scroll-film per Extillo Gin, POP Energy e MIXCRAFT, un video di proposta commerciale e un assistente showroom per Cattelan Italia, e un agente vocale che risponde al telefono per SGD Group.">', out, count=1)
 out = out.replace("say('Email copied')", "say('Email copiata')")
