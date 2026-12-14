@@ -558,4 +558,5 @@ IT = {
 'Ten rooms. Jump to the one you need.': 'Dieci stanze. Vai dritto a quella che ti serve.',
 'Ten rooms, seven works. Scroll to walk in.': 'Dieci stanze, sette opere. Scorri per entrare.',
 'rd': '°',
+'€10 million to invest for a semi-institutional investor. Not their main portfolio, but the dynamic slice on top of it: bold ideas, hard numbers and one jury to convince.': '10 milioni di euro da investire per un investitore semi-istituzionale. Non il suo portafoglio principale, ma la parte dinamica che ci sta sopra: idee audaci, numeri solidi e una giuria da convincere.',
 }
