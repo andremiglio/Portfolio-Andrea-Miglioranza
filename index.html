@@ -681,7 +681,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
         <li class="us"><b>Cliente</b>Sì, che è urgente: a fine mese abbiamo il controllo dell’ASL.</li>
         <li class="ag"><b>Giulia</b>Ricapitolando: blatte in cucina della sua trattoria a Castelfranco Veneto. Ho segnalato la richiesta come urgente. La ricontatteremo entro oggi. Buona giornata, signor Ferrero!</li>
       </ol>
-      <button type="button" class="call-play" data-play-call aria-pressed="false"><span class="ic" aria-hidden="true">▶</span><span>Listen to the real call</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">1:44</span></button>
+      <button type="button" class="call-play" data-play-call aria-pressed="false"><span class="ic" aria-hidden="true">▶</span><span>Listen to the real call</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">1:43</span></button>
       <audio id="giulia-audio" src="giulia/chiamata-trattoria.mp3" preload="none"></audio>
       <p class="call-note">A real test call, unedited. I played the restaurant owner.</p>
     </div>
@@ -708,7 +708,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <details class="making" style="margin:0 0 6vh"><summary>How I made it</summary><div><div class="nums" role="list">
     <div class="num" role="listitem"><b>24/7</b><span>every call answered, nights and weekends too</span></div>
     <div class="num" role="listitem"><b>13</b><span>fields filled in automatically after each call</span></div>
-    <div class="num" role="listitem"><b>1:44</b><span>for a full urgent call, from hello to email</span></div>
+    <div class="num" role="listitem"><b>1:43</b><span>for a full urgent call, from hello to email</span></div>
     <div class="num" role="listitem"><b>~13¢</b><span>per minute of conversation</span></div>
   </div>
   <div class="brief"><h3>The brief</h3><div>
@@ -931,8 +931,8 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
     function sync(){ var on = !a.paused; bs.forEach(function(b){ b.setAttribute('aria-pressed', on); var ic = b.querySelector('.ic'); if (ic) ic.textContent = on ? '❚❚' : '▶'; }); }
     bs.forEach(function(b){ b.addEventListener('click', function(){ if (a.paused) { var p = a.play(); if (p && p.catch) p.catch(function(){}); } else a.pause(); }); });
     a.addEventListener('play', sync); a.addEventListener('pause', sync);
-    a.addEventListener('ended', function(){ a.currentTime = 0; if (bar) bar.style.width = '0'; if (t) t.textContent = '1:44'; sync(); });
-    a.addEventListener('timeupdate', function(){ if (bar && a.duration) bar.style.width = (a.currentTime / a.duration * 100) + '%'; if (t && a.currentTime) t.textContent = fmt(a.currentTime) + ' / 1:44'; });
+    a.addEventListener('ended', function(){ a.currentTime = 0; if (bar) bar.style.width = '0'; if (t) t.textContent = '1:43'; sync(); });
+    a.addEventListener('timeupdate', function(){ if (bar && a.duration) bar.style.width = (a.currentTime / a.duration * 100) + '%'; if (t && a.currentTime) t.textContent = fmt(a.currentTime) + ' / 1:43'; });
   })();
 
   // quick index
