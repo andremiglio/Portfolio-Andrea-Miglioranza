@@ -442,4 +442,6 @@ IT = {
 'A 2-second pause, like a person picking up': 'Una pausa di 2 secondi, come una persona che risponde',
 'Emails rejected by Gmail': 'Mail rifiutate da Gmail',
 'A plain subject line that always gets through': 'Un oggetto semplice che arriva sempre',
+'The whole test call, unedited: scroll to read it all. I played the restaurant owner.': 'La chiamata di prova completa, senza tagli: scorri per leggerla tutta. Il ristoratore lo interpretavo io.',
+'Full transcript of the call': 'Trascrizione completa della chiamata',
 }

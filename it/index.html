@@ -274,6 +274,9 @@ main{overflow-x:clip}
 .mail-grid dt{color:var(--muted)}.mail-grid dd{margin:0}
 .mail-btn{display:inline-block;margin:16px 0 0;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;font-size:14px;font-weight:600}
 button.mail-btn{border:0;font-family:inherit;cursor:pointer}
+#callcard .call-lines{max-height:min(470px,62vh);overflow-y:auto;overscroll-behavior:contain;padding:2px 8px 18px 0;scrollbar-width:thin;scrollbar-color:var(--line) transparent;-webkit-mask-image:linear-gradient(#000 calc(100% - 36px),transparent);mask-image:linear-gradient(#000 calc(100% - 36px),transparent)}
+#callcard .call-lines.end{-webkit-mask-image:none;mask-image:none}
+#callcard .call-lines:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:8px}
 .call-play{display:flex;align-items:center;gap:12px;width:100%;margin:14px 0 0;padding:10px 12px;border:0;border-radius:12px;background:color-mix(in oklch,var(--fg) 8%,transparent);color:var(--fg);font:inherit;font-size:14.5px;font-weight:600;text-align:left;cursor:pointer}
 .call-play:hover{background:color-mix(in oklch,var(--fg) 12%,transparent)}
 .call-play .ic{flex:none;width:30px;height:30px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:11px}
@@ -669,21 +672,30 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <div class="talk">
     <div class="call" id="callcard" aria-label="Chiamata di prova reale tra un ristoratore e l’agente vocale">
       <div class="call-top"><span class="call-live"><i></i>Chiamata in arrivo</span><span>SGD Group · Giulia, assistente virtuale</span></div>
-      <ol class="call-lines" lang="it">
+      <ol class="call-lines" lang="it" tabindex="0" aria-label="Trascrizione completa della chiamata">
         <li class="ag"><b>Giulia</b>Buongiorno, sono Giulia, l’assistente virtuale di SGD Group. Come posso aiutarla?</li>
-        <li class="us"><b>Cliente</b>Buongiorno, chiamo perché ho trovato delle blatte nella cucina del mio ristorante.</li>
+        <li class="us"><b>Cliente</b>Buongiorno, io chiamo perché ho trovato delle blatte all’interno della cucina del mio ristorante.</li>
         <li class="ag"><b>Giulia</b>Capisco, non è per niente piacevole. Ne ha visto qualcuno ogni tanto o ne vede tanti ogni giorno?</li>
-        <li class="us"><b>Cliente</b>Oggi è la prima volta che le vediamo, saranno tre o quattro.</li>
+        <li class="us"><b>Cliente</b>In realtà oggi è la prima volta che le vediamo, e sono tre o quattro, da quanto mi è sembrato.</li>
         <li class="ag"><b>Giulia</b>Va bene. È già cliente SGD?</li>
         <li class="us"><b>Cliente</b>No, è la prima volta che chiamo.</li>
-        <li class="gap" aria-hidden="true">· · ·</li>
-        <li class="ag"><b>Giulia</b>Vuole aggiungere qualcos’altro di utile per il tecnico?</li>
-        <li class="us"><b>Cliente</b>Sì, che è urgente: a fine mese abbiamo il controllo dell’ASL.</li>
-        <li class="ag"><b>Giulia</b>Ricapitolando: blatte in cucina della sua trattoria a Castelfranco Veneto. Ho segnalato la richiesta come urgente. La ricontatteremo entro oggi. Buona giornata, signor Ferrero!</li>
+        <li class="ag"><b>Giulia</b>Capito. In che comune e in che via si trova il ristorante?</li>
+        <li class="us"><b>Cliente</b>Il ristorante è a Castelfranco Veneto, in via Garibaldi otto.</li>
+        <li class="ag"><b>Giulia</b>Perfetto. Mi dice nome e cognome e il nome del ristorante?</li>
+        <li class="us"><b>Cliente</b>Sì, mi chiamo Luca Ferrero, e il nome del ristorante è Trattoria al Portico.</li>
+        <li class="ag"><b>Giulia</b>Grazie. Mi dice il suo numero di telefono?</li>
+        <li class="us"><b>Cliente</b>Sì, tre sei sei due tre zero sette sette tre zero.</li>
+        <li class="ag"><b>Giulia</b>Tre sei sei, due tre zero, sette sette tre zero. Corretto?</li>
+        <li class="us"><b>Cliente</b>Sì, esatto.</li>
+        <li class="ag"><b>Giulia</b>Per il sopralluogo preferisce la mattina o il pomeriggio? In quali giorni?</li>
+        <li class="us"><b>Cliente</b>La mattina, dalle nove alle undici se possibile, da lunedì a giovedì.</li>
+        <li class="ag"><b>Giulia</b>Va bene. Vuole aggiungere qualcos’altro di utile per il tecnico?</li>
+        <li class="us"><b>Cliente</b>Sì, che è urgente, dato che a fine mese abbiamo il controllo dell’ASL, quindi dovremmo risolvere il prima possibile.</li>
+        <li class="ag"><b>Giulia</b>Capito. Ricapitolando: blatte in cucina della sua trattoria a Castelfranco Veneto. Ho segnalato la richiesta come urgente per il controllo dell’ASL. La ricontatteremo entro oggi. Grazie per aver chiamato SGD Group, buona giornata, signor Ferrero!</li>
       </ol>
       <button type="button" class="call-play" data-play-call aria-pressed="false"><span class="ic" aria-hidden="true">▶</span><span>Ascolta la chiamata vera</span><span class="bar" aria-hidden="true"><i></i></span><span class="t">1:43</span></button>
       <audio id="giulia-audio" src="../giulia/chiamata-trattoria.mp3" preload="none"></audio>
-      <p class="call-note">Una vera chiamata di prova, senza tagli. Il ristoratore lo interpretavo io.</p>
+      <p class="call-note">La chiamata di prova completa, senza tagli: scorri per leggerla tutta. Il ristoratore lo interpretavo io.</p>
     </div>
     <div>
       <p class="status"><b>Prototipo di mia iniziativa</b>Realizzato lavorando in SGD Group, 2026</p>
@@ -920,8 +932,13 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
     var ls = [].slice.call(c.querySelectorAll('.call-lines li')); c.classList.add('wait');
     ls.forEach(function(l){ l.style.transitionDelay = '0s'; });
     var io = new IntersectionObserver(function(es){ if (!es[0].isIntersecting) return; io.disconnect();
-      ls.forEach(function(l, i){ l.style.transitionDelay = (i * .55) + 's'; }); c.classList.remove('wait'); }, { threshold: .35 });
+      ls.forEach(function(l, i){ l.style.transitionDelay = (Math.min(i, 8) * .55) + 's'; }); c.classList.remove('wait'); }, { threshold: .35 });
     io.observe(c); })();
+
+  // the full transcript scrolls; the fade at the bottom goes away at the end
+  (function(){ var l = document.querySelector('#callcard .call-lines'); if (!l) return;
+    function f(){ l.classList.toggle('end', l.scrollTop + l.clientHeight >= l.scrollHeight - 4); }
+    l.addEventListener('scroll', f, { passive: true }); f(); })();
 
   // the real test call: one audio, two play buttons (call card and email)
   (function(){ var a = document.getElementById('giulia-audio'); if (!a) return;
