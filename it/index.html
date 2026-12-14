@@ -95,6 +95,14 @@ main{overflow-x:clip}
 .now-txt p{margin:0 0 2px;color:var(--muted);font-size:14px}
 .now-txt strong{font-size:24px;line-height:1.15;font-weight:700;color:#21264d;letter-spacing:-.01em}
 .now-txt span{font-size:16px;font-weight:500;color:var(--fg)}
+.wins-h{margin:28px 0 10px;color:var(--muted);font-size:14px}
+.wins{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.wins a{display:flex;align-items:center;gap:14px;padding:12px 20px 12px 12px;background:#fff;border:1px solid rgba(33,38,77,.12);border-radius:18px;text-decoration:none;color:inherit;box-shadow:0 1px 0 rgba(33,38,77,.04),0 14px 30px -22px rgba(33,38,77,.35);transition:transform .2s,box-shadow .2s}
+.wins a:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(33,38,77,.04),0 20px 36px -22px rgba(33,38,77,.45)}
+.wins .medal{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:750;font-size:15px;letter-spacing:-.02em;color:#fff;background:linear-gradient(145deg,#d49a5c,#8f5626);box-shadow:inset 0 0 0 3px rgba(255,255,255,.28)}
+.wins .medal.blue{background:var(--accent);font-size:13px}
+.wins strong{display:block;font-size:16.5px;font-weight:700;color:#21264d;line-height:1.2;letter-spacing:-.01em}
+.wins small{display:block;font-size:13.5px;color:var(--muted);margin-top:3px}
 .welcome{display:block;text-align:center;text-decoration:none;padding:34px 0 30px}
 .welcome b{display:block;font-weight:600;font-size:16px}
 .welcome span{color:var(--muted);font-size:15px}
@@ -156,6 +164,21 @@ main{overflow-x:clip}
 .gave ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
 .gave li{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14.5px;font-weight:500}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.alloc{margin:clamp(24px,4vh,36px) 0 clamp(28px,5vh,48px);padding:clamp(18px,2.4vw,28px);border-radius:20px;background:color-mix(in oklch,var(--fg) 5%,transparent);box-shadow:inset 0 0 0 1px var(--line)}
+.alloc-h{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.alloc-bar{display:flex;height:22px;border-radius:999px;overflow:hidden;gap:3px}
+.alloc-bar i{flex:0 0 var(--w);background:var(--c)}
+.alloc-key{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 18px}
+.alloc-key li{font-size:14.5px;line-height:1.35;color:var(--muted);padding-left:16px;position:relative}
+.alloc-key li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:3px;background:var(--c)}
+.alloc-key b{display:block;color:var(--fg);font-size:19px;font-weight:650;letter-spacing:-.02em}
+.alloc-key .mine b::after{content:" ★";color:var(--c);font-size:14px}
+.alloc-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.alloc-nums b{display:block;font-size:clamp(26px,2.6vw,36px);line-height:1;font-weight:620;letter-spacing:-.03em}
+.alloc-nums span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+.alloc-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
+@media (min-width:981px){#w-fin .steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:980px){.alloc-key{grid-template-columns:1fr 1fr}.alloc-nums{grid-template-columns:1fr 1fr}}
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px;text-decoration:none;background:var(--fg);color:var(--bg);border:0;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}
 .btn svg{width:14px;height:14px}
@@ -410,7 +433,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
 <div class="index" id="index" role="dialog" aria-modal="true" aria-labelledby="index-h"><div class="sheet">
   <button type="button" class="x" id="index-x">Chiudi</button>
   <h2 id="index-h">Vai di fretta?</h2><p>Nove stanze. Vai dritto a quella che ti serve.</p>
-  <ol><li><a href="#hello"><b>01</b><span>Ciao<small>Chi sono e cosa faccio oggi</small></span></a></li><li><a href="#approach"><b>02</b><span>Passioni<small>AI, marketing, video e automazioni</small></span></a></li><li><a href="#work"><b>03</b><span>Progetti<small>Siti, animazioni e un video</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistente<small>La parte 2 della proposta Cattelan, da provare</small></span></a></li><li><a href="#calls"><b>05</b><span>Chiamate<small>Un agente vocale che risponde al telefono</small></span></a></li><li><a href="#path"><b>06</b><span>Percorso<small>Scuola, università, lavoro</small></span></a></li><li><a href="#tools"><b>07</b><span>Strumenti<small>Con cosa realizzo i progetti</small></span></a></li><li><a href="#other"><b>08</b><span>Altri lavori<small>Extillo Gin, un sito scroll-film</small></span></a></li><li><a href="#card"><b>09</b><span>Biglietto<small>Contatti e un biglietto da portare via</small></span></a></li></ol>
+  <ol><li><a href="#hello"><b>01</b><span>Ciao<small>Chi sono e cosa faccio oggi</small></span></a></li><li><a href="#approach"><b>02</b><span>Passioni<small>AI, marketing, video e automazioni</small></span></a></li><li><a href="#work"><b>03</b><span>Progetti<small>Hackathon, siti, animazioni e un film</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistente<small>La parte 2 della proposta Cattelan, da provare</small></span></a></li><li><a href="#calls"><b>05</b><span>Chiamate<small>Un agente vocale che risponde al telefono</small></span></a></li><li><a href="#path"><b>06</b><span>Percorso<small>Scuola, università, lavoro</small></span></a></li><li><a href="#tools"><b>07</b><span>Strumenti<small>Con cosa realizzo i progetti</small></span></a></li><li><a href="#other"><b>08</b><span>Altri lavori<small>Extillo Gin, un sito scroll-film</small></span></a></li><li><a href="#card"><b>09</b><span>Biglietto<small>Contatti e un biglietto da portare via</small></span></a></li></ol>
 </div></div>
 <main id="main">
 
@@ -421,12 +444,17 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <p class="lede">Faccio marketing con l’intelligenza artificiale: siti che si scorrono come un film, video di prodotto e assistenti che vendono.</p>
       <div class="now"><picture><source srcset="../img/hfarm-college.webp" type="image/webp"><img class="now-logo" src="../img/hfarm-college.png" width="300" height="276" alt="Logo di H-FARM College"></picture>
         <div class="now-txt"><p>In questo momento</p><strong>Studente presso H-FARM College</strong><span>Business Creation &amp; Entrepreneurship</span></div></div>
+      <p class="wins-h">Risultati</p>
+      <ul class="wins">
+        <li><a href="#w-fin"><span class="medal" aria-hidden="true">3°</span><span><strong>3° posto, Financial Hackathon</strong><small>Top 8 su 36 squadre · Milano, 2026</small></span></a></li>
+        <li><a href="#w-audi"><span class="medal blue" aria-hidden="true">Top 10</span><span><strong>Top 10, H-ACK Audi</strong><small>Scelti per presentare alla giuria · H-FARM, 2026</small></span></a></li>
+      </ul>
     </div>
     <figure class="exhibit-fig">
       <div class="figure" id="hang"><div class="tilt"><picture><source srcset="../img/andrea-cutout.webp" type="image/webp"><img src="../img/andrea-cutout.png" width="501" height="585" alt="Andrea Miglioranza con una t-shirt bianca, sorridente"></picture></div><span class="floor" aria-hidden="true"></span></div>
     </figure>
   </div>
-  <a class="welcome" href="#approach"><b>Benvenuto nella mia mostra.</b><span>Nove stanze, sei opere. Scorri per entrare.</span></a>
+  <a class="welcome" href="#approach"><b>Benvenuto nella mia mostra.</b><span>Nove stanze, sette opere. Scorri per entrare.</span></a>
 </div></section>
 
 <section class="room" id="approach" data-theme="light" aria-labelledby="approach-h"><div class="wrap">
@@ -444,12 +472,65 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <div class="door"><h2 id="work-h" data-words>Cosa ho realizzato?</h2></div>
   <div class="work">
     <aside class="inroom"><nav aria-label="In questa stanza"><p>In questa stanza</p><ol>
-      <li><a href="#w-audi" data-piece="w-audi"><b>01</b>Audi Match</a></li>
-      <li><a href="#w-pop" data-piece="w-pop"><b>02</b>POP e MIXCRAFT</a></li>
-      <li><a href="#w-film" data-piece="w-film"><b>03</b>Cattelan, il video</a></li>
-      <li><a href="#assistant"><b>04</b>Cattelan, l’assistente</a></li>
+      <li><a href="#w-fin" data-piece="w-fin"><b>01</b>Resilient Growth</a></li>
+      <li><a href="#w-audi" data-piece="w-audi"><b>02</b>Audi Match</a></li>
+      <li><a href="#w-pop" data-piece="w-pop"><b>03</b>POP e MIXCRAFT</a></li>
+      <li><a href="#w-film" data-piece="w-film"><b>04</b>Cattelan, il video</a></li>
+      <li><a href="#assistant"><b>05</b>Cattelan, l’assistente</a></li>
     </ol></nav></aside>
-    <div><article class="piece" id="w-audi" data-bg="oklch(17% .025 20)" data-theme="dark" aria-labelledby="w-audi-t">
+    <div><article class="piece" id="w-fin" data-bg="oklch(21% .04 165)" data-theme="dark" aria-labelledby="w-fin-t">
+  <p class="status"><b>3° posto · Top 8 su 36 squadre</b>Financial Hackathon di Finanz, Witzard, Scalable Capital e New York Fellowship, Milano, 2026</p>
+  <h3 id="w-fin-t" data-words>Resilient Growth</h3>
+  <p class="sub" data-words>Affidereste 10 milioni di euro a questa squadra?</p>
+  <div class="alloc" role="group" aria-label="Come è diviso il portafoglio da 10 milioni">
+    <p class="alloc-h">Come abbiamo diviso i 10 milioni</p>
+    <div class="alloc-bar" aria-hidden="true"><i style="--w:29%;--c:oklch(70% .11 235)"></i><i style="--w:24.5%;--c:oklch(78% .1 90)"></i><i style="--w:16.5%;--c:oklch(68% .13 300)"></i><i style="--w:15%;--c:oklch(72% .17 50)"></i><i style="--w:15%;--c:oklch(76% .07 165)"></i></div>
+    <ul class="alloc-key">
+      <li style="--c:oklch(70% .11 235)"><b>29%</b>Economia reale con tassi alti</li>
+      <li style="--c:oklch(78% .1 90)"><b>24,5%</b>Difensivi e coperture</li>
+      <li style="--c:oklch(68% .13 300)"><b>16,5%</b>Abilitatori dell’AI</li>
+      <li class="mine" style="--c:oklch(72% .17 50)"><b>15%</b>Sicurezza post-quantum</li>
+      <li style="--c:oklch(76% .07 165)"><b>15%</b>Reddito e liquidità</li>
+    </ul>
+    <div class="alloc-nums" role="list">
+      <div role="listitem"><b>8,3%</b><span>rendimento annuo atteso</span></div>
+      <div role="listitem"><b>15%</b><span>volatilità attesa</span></div>
+      <div role="listitem"><b>24</b><span>strumenti, nessuna azione sopra il 6%</span></div>
+      <div role="listitem"><b>0%</b><span>crypto, dopo averle testate</span></div>
+    </div>
+    <p class="alloc-note">★ La nostra tesi distintiva. Dati di mercato fino al 4 dicembre 2026.</p>
+  </div>
+  <div class="cols">
+    <div><p class="desc" data-words>La sfida: costruire un portafoglio da 10 milioni di euro per un investitore semi-istituzionale, e difenderlo in tre minuti davanti a una giuria. La nostra risposta si reggeva su una tesi che le altre squadre non avevano, e sull’onestà sui suoi limiti. Su 36 squadre siamo arrivati tra le otto finaliste, e poi sul podio, terzi.</p>
+      <div class="gave"><p>Cosa ci è voluto</p><ul><li>Lavoro di squadra</li><li>Ricerca di mercato</li><li>Costruzione del portafoglio</li><li>Analisi del rischio</li><li>Pitch</li></ul></div></div>
+    <dl class="facts">
+      <div><dt>La tesi</dt><dd data-words>Il 2 dicembre la NSA ha chiesto di passare alla crittografia post-quantum: un rischio per Bitcoin, anni di spesa per la cybersecurity.</dd></div>
+      <div><dt>Il processo</dt><dd data-words>Le notizie del mese sono diventate dieci previsioni in un modello Black-Litterman. I pesi li ha decisi il modello, non noi.</dd></div>
+      <div><dt>La prova</dt><dd data-words>Backtest, un test fuori campione, due simulazioni Monte Carlo e dieci stress test.</dd></div>
+      <div><dt>L’onestà</dt><dd data-words>Abbiamo tenuto separati i rendimenti passati dalle previsioni, e messo alla prova anche i nostri dubbi sulle crypto.</dd></div>
+    </dl>
+  </div>
+  <details class="making"><summary>Come l’abbiamo realizzato</summary><div>
+    <div class="nums" role="list">
+      <div class="num" role="listitem"><b>Top 8</b><span>su 36 squadre, scelte per la finale</span></div>
+      <div class="num" role="listitem"><b>3°</b><span>posto sul podio</span></div>
+      <div class="num" role="listitem"><b>−20,7%</b><span>rifacendo il crollo del COVID, contro il −26,1% dell’MSCI World</span></div>
+      <div class="num" role="listitem"><b>10</b><span>stress test, dallo shock dei tassi del 2022 a un attacco quantistico</span></div>
+    </div>
+    <div class="brief"><h3>Il brief</h3><div>
+      <p>Il Financial Hackathon, organizzato a Milano da Finanz, Witzard, Scalable Capital e New York Fellowship. Il mandato: 10 milioni di euro per un investitore semi-istituzionale che ha già un nucleo diversificato, quindi questa è la parte dinamica. Ammessi azioni, ETF obbligazionari, ETC su materie prime e crypto; esclusi ETF azionari, derivati, vendite allo scoperto e leva. Una sola domanda a cui rispondere: affidereste 10 milioni a questa squadra?</p>
+      <p>Eravamo una squadra di tre, il Team Umani. La nostra presentazione si reggeva su tre cose: una tesi costruita sulle notizie di quel mese, un processo che trasforma le notizie in numeri, e l’onestà su cosa i numeri possono promettere e cosa no. Siamo arrivati tra gli otto finalisti, abbiamo presentato alla giuria e siamo arrivati terzi.</p>
+    </div></div>
+    <section class="process" aria-labelledby="pr-fin"><h3 id="pr-fin">Dalle notizie ai pesi</h3><ol class="steps">
+      <li><h4>Universo</h4><p>29 candidati in quattro classi di attivi, scelti a partire dai temi macro.</p></li>
+      <li><h4>Dati</h4><p>361 settimane di prezzi, da gennaio 2020 a dicembre 2026, tutto in euro.</p></li>
+      <li><h4>Rischio</h4><p>Due modi di misurarlo, uno per il lungo periodo e uno per il mercato di oggi.</p></li>
+      <li><h4>Black-Litterman</h4><p>Le notizie diventano dieci previsioni, ognuna con un livello di fiducia dichiarato.</p></li>
+      <li><h4>Ottimizzazione</h4><p>Il miglior rendimento per il rischio, dentro dei limiti: volatilità fino al 16%, un titolo fino al 6%, un tema fino al 18%.</p></li>
+      <li><h4>Validazione</h4><p>Backtest, test walk-forward, due simulazioni Monte Carlo e dieci stress test.</p></li>
+    </ol></section>
+  </div></details>
+</article><article class="piece" id="w-audi" data-bg="oklch(17% .025 20)" data-theme="dark" aria-labelledby="w-audi-t">
   <p class="status"><b>Tra i 10 migliori team</b>H-ACK Audi, Co-Design the Future, H-FARM, 2026</p>
   <h3 id="w-audi-t" data-words>Audi Match</h3>
   <p class="sub" data-words>E se scegliere un’auto fosse semplice come uno swipe?</p>
@@ -749,7 +830,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <ol class="path">
     <li><div class="side"><time>2021 – 2025</time><span class="logotile"><picture><source srcset="../img/hfarm-school.webp" type="image/webp"><img class="pathlogo" src="../img/hfarm-school.png" width="360" height="245" alt="Logo di H-FARM International School" loading="lazy"></picture></span></div><div><h3 data-words>H-FARM International School</h3><p data-words>International Baccalaureate, con indirizzo Business Management &amp; Economics.</p><p class="more" data-words>Progetti di business, ricerca e lavoro di squadra in una classe internazionale, dove è nato il mio interesse per imprenditorialità, strategia e innovazione.</p><figure class="pathpic"><img src="../img/diploma.jpg" width="600" height="800" alt="Andrea con toga e tocco, sorridente, il giorno del diploma" loading="lazy"><figcaption>Il giorno del diploma IB, 2025</figcaption></figure></div></li>
     <li><div class="side"><time>2025 – oggi</time><span class="logotile"><picture><source srcset="../img/hfarm-college.webp" type="image/webp"><img class="pathlogo" src="../img/hfarm-college.png" width="300" height="276" alt="Logo di H-FARM College" loading="lazy"></picture></span></div><div><h3 data-words>H-FARM College</h3><p data-words>Laurea triennale in Business Creation &amp; Entrepreneurship, secondo anno.</p><div class="years"><div class="yr"><h4>Primo anno <span>Completato</span></h4><ul><li>Mathematics for Business</li><li>Principles of Finance and Accounting</li><li>Statistics</li><li>Principles of Marketing</li><li>Principles of Economics</li><li>Management Principles</li></ul><p class="yr-sub">Corsi di approfondimento</p><ul><li>Project Management</li><li>Entrepreneurship</li></ul></div><div class="yr cur"><h4>Secondo anno <span>In corso</span></h4><ul><li>Big Data and AI in Business</li><li>Introductory Cybersecurity</li><li>Data-Driven Decision Making</li></ul><p class="yr-sub">Corso di approfondimento</p><ul><li>Data Management with Python</li></ul></div></div></div></li>
-    <li><time>2026</time><div><h3 data-words>Questo portfolio</h3><p data-words>Sei opere fatte con l’AI, e due nuove ogni mese.</p><span class="tag">In crescita</span></div></li>
+    <li><time>2026</time><div><h3 data-words>Questo portfolio</h3><p data-words>Sette opere, e due nuove ogni mese.</p><span class="tag">In crescita</span></div></li>
   </ol>
 </div></section>
 

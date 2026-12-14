@@ -95,6 +95,14 @@ main{overflow-x:clip}
 .now-txt p{margin:0 0 2px;color:var(--muted);font-size:14px}
 .now-txt strong{font-size:24px;line-height:1.15;font-weight:700;color:#21264d;letter-spacing:-.01em}
 .now-txt span{font-size:16px;font-weight:500;color:var(--fg)}
+.wins-h{margin:28px 0 10px;color:var(--muted);font-size:14px}
+.wins{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.wins a{display:flex;align-items:center;gap:14px;padding:12px 20px 12px 12px;background:#fff;border:1px solid rgba(33,38,77,.12);border-radius:18px;text-decoration:none;color:inherit;box-shadow:0 1px 0 rgba(33,38,77,.04),0 14px 30px -22px rgba(33,38,77,.35);transition:transform .2s,box-shadow .2s}
+.wins a:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(33,38,77,.04),0 20px 36px -22px rgba(33,38,77,.45)}
+.wins .medal{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:750;font-size:15px;letter-spacing:-.02em;color:#fff;background:linear-gradient(145deg,#d49a5c,#8f5626);box-shadow:inset 0 0 0 3px rgba(255,255,255,.28)}
+.wins .medal.blue{background:var(--accent);font-size:13px}
+.wins strong{display:block;font-size:16.5px;font-weight:700;color:#21264d;line-height:1.2;letter-spacing:-.01em}
+.wins small{display:block;font-size:13.5px;color:var(--muted);margin-top:3px}
 .welcome{display:block;text-align:center;text-decoration:none;padding:34px 0 30px}
 .welcome b{display:block;font-weight:600;font-size:16px}
 .welcome span{color:var(--muted);font-size:15px}
@@ -156,6 +164,21 @@ main{overflow-x:clip}
 .gave ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
 .gave li{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14.5px;font-weight:500}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.alloc{margin:clamp(24px,4vh,36px) 0 clamp(28px,5vh,48px);padding:clamp(18px,2.4vw,28px);border-radius:20px;background:color-mix(in oklch,var(--fg) 5%,transparent);box-shadow:inset 0 0 0 1px var(--line)}
+.alloc-h{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.alloc-bar{display:flex;height:22px;border-radius:999px;overflow:hidden;gap:3px}
+.alloc-bar i{flex:0 0 var(--w);background:var(--c)}
+.alloc-key{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 18px}
+.alloc-key li{font-size:14.5px;line-height:1.35;color:var(--muted);padding-left:16px;position:relative}
+.alloc-key li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:3px;background:var(--c)}
+.alloc-key b{display:block;color:var(--fg);font-size:19px;font-weight:650;letter-spacing:-.02em}
+.alloc-key .mine b::after{content:" ★";color:var(--c);font-size:14px}
+.alloc-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.alloc-nums b{display:block;font-size:clamp(26px,2.6vw,36px);line-height:1;font-weight:620;letter-spacing:-.03em}
+.alloc-nums span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+.alloc-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
+@media (min-width:981px){#w-fin .steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:980px){.alloc-key{grid-template-columns:1fr 1fr}.alloc-nums{grid-template-columns:1fr 1fr}}
 .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:10px 18px;font-weight:600;font-size:15px;text-decoration:none;background:var(--fg);color:var(--bg);border:0;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--fg);box-shadow:inset 0 0 0 1px var(--line)}
 .btn svg{width:14px;height:14px}
@@ -410,7 +433,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
 <div class="index" id="index" role="dialog" aria-modal="true" aria-labelledby="index-h"><div class="sheet">
   <button type="button" class="x" id="index-x">Close</button>
   <h2 id="index-h">In a hurry?</h2><p>Nine rooms. Jump to the one you need.</p>
-  <ol><li><a href="#hello"><b>01</b><span>Hello<small>Who I am and what I do now</small></span></a></li><li><a href="#approach"><b>02</b><span>Passions<small>AI, marketing, films and automations</small></span></a></li><li><a href="#work"><b>03</b><span>Work<small>Websites, animations and a film</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistant<small>Part 2 of the Cattelan proposal, live</small></span></a></li><li><a href="#calls"><b>05</b><span>Calls<small>A voice agent that answers the phone</small></span></a></li><li><a href="#path"><b>06</b><span>Path<small>School, college, work</small></span></a></li><li><a href="#tools"><b>07</b><span>Tools<small>What I make things with</small></span></a></li><li><a href="#other"><b>08</b><span>Other work<small>Extillo Gin, a scroll-film website</small></span></a></li><li><a href="#card"><b>09</b><span>Card<small>Contacts, and a card to take</small></span></a></li></ol>
+  <ol><li><a href="#hello"><b>01</b><span>Hello<small>Who I am and what I do now</small></span></a></li><li><a href="#approach"><b>02</b><span>Passions<small>AI, marketing, films and automations</small></span></a></li><li><a href="#work"><b>03</b><span>Work<small>Hackathons, websites, animations and a film</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistant<small>Part 2 of the Cattelan proposal, live</small></span></a></li><li><a href="#calls"><b>05</b><span>Calls<small>A voice agent that answers the phone</small></span></a></li><li><a href="#path"><b>06</b><span>Path<small>School, college, work</small></span></a></li><li><a href="#tools"><b>07</b><span>Tools<small>What I make things with</small></span></a></li><li><a href="#other"><b>08</b><span>Other work<small>Extillo Gin, a scroll-film website</small></span></a></li><li><a href="#card"><b>09</b><span>Card<small>Contacts, and a card to take</small></span></a></li></ol>
 </div></div>
 <main id="main">
 
@@ -421,12 +444,17 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <p class="lede">I make marketing with AI: websites you scroll like a film, product videos and assistants that sell.</p>
       <div class="now"><picture><source srcset="img/hfarm-college.webp" type="image/webp"><img class="now-logo" src="img/hfarm-college.png" width="300" height="276" alt="H-FARM College logo"></picture>
         <div class="now-txt"><p>Right now</p><strong>Student at H-FARM College</strong><span>Business Creation &amp; Entrepreneurship</span></div></div>
+      <p class="wins-h">Results</p>
+      <ul class="wins">
+        <li><a href="#w-fin"><span class="medal" aria-hidden="true">3rd</span><span><strong>3rd place, Financial Hackathon</strong><small>Top 8 of 36 teams · Milan, 2026</small></span></a></li>
+        <li><a href="#w-audi"><span class="medal blue" aria-hidden="true">Top 10</span><span><strong>Top 10 team, H-ACK Audi</strong><small>Chosen to pitch to the jury · H-FARM, 2026</small></span></a></li>
+      </ul>
     </div>
     <figure class="exhibit-fig">
       <div class="figure" id="hang"><div class="tilt"><picture><source srcset="img/andrea-cutout.webp" type="image/webp"><img src="img/andrea-cutout.png" width="501" height="585" alt="Andrea Miglioranza in a white t-shirt, smiling"></picture></div><span class="floor" aria-hidden="true"></span></div>
     </figure>
   </div>
-  <a class="welcome" href="#approach"><b>Welcome to my exhibition.</b><span>Nine rooms, six works. Scroll to walk in.</span></a>
+  <a class="welcome" href="#approach"><b>Welcome to my exhibition.</b><span>Nine rooms, seven works. Scroll to walk in.</span></a>
 </div></section>
 
 <section class="room" id="approach" data-theme="light" aria-labelledby="approach-h"><div class="wrap">
@@ -444,12 +472,65 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <div class="door"><h2 id="work-h" data-words>What have I made?</h2></div>
   <div class="work">
     <aside class="inroom"><nav aria-label="In this room"><p>In this room</p><ol>
-      <li><a href="#w-audi" data-piece="w-audi"><b>01</b>Audi Match</a></li>
-      <li><a href="#w-pop" data-piece="w-pop"><b>02</b>POP and MIXCRAFT</a></li>
-      <li><a href="#w-film" data-piece="w-film"><b>03</b>Cattelan, the film</a></li>
-      <li><a href="#assistant"><b>04</b>Cattelan, the assistant</a></li>
+      <li><a href="#w-fin" data-piece="w-fin"><b>01</b>Resilient Growth</a></li>
+      <li><a href="#w-audi" data-piece="w-audi"><b>02</b>Audi Match</a></li>
+      <li><a href="#w-pop" data-piece="w-pop"><b>03</b>POP and MIXCRAFT</a></li>
+      <li><a href="#w-film" data-piece="w-film"><b>04</b>Cattelan, the film</a></li>
+      <li><a href="#assistant"><b>05</b>Cattelan, the assistant</a></li>
     </ol></nav></aside>
-    <div><article class="piece" id="w-audi" data-bg="oklch(17% .025 20)" data-theme="dark" aria-labelledby="w-audi-t">
+    <div><article class="piece" id="w-fin" data-bg="oklch(21% .04 165)" data-theme="dark" aria-labelledby="w-fin-t">
+  <p class="status"><b>3rd place · Top 8 of 36 teams</b>Financial Hackathon by Finanz, Witzard, Scalable Capital and New York Fellowship, Milan, 2026</p>
+  <h3 id="w-fin-t" data-words>Resilient Growth</h3>
+  <p class="sub" data-words>Would you trust this team with €10 million?</p>
+  <div class="alloc" role="group" aria-label="How the €10 million portfolio is split">
+    <p class="alloc-h">How we split the €10 million</p>
+    <div class="alloc-bar" aria-hidden="true"><i style="--w:29%;--c:oklch(70% .11 235)"></i><i style="--w:24.5%;--c:oklch(78% .1 90)"></i><i style="--w:16.5%;--c:oklch(68% .13 300)"></i><i style="--w:15%;--c:oklch(72% .17 50)"></i><i style="--w:15%;--c:oklch(76% .07 165)"></i></div>
+    <ul class="alloc-key">
+      <li style="--c:oklch(70% .11 235)"><b>29%</b>Real economy at high rates</li>
+      <li style="--c:oklch(78% .1 90)"><b>24.5%</b>Defensives and hedges</li>
+      <li style="--c:oklch(68% .13 300)"><b>16.5%</b>AI enablers</li>
+      <li class="mine" style="--c:oklch(72% .17 50)"><b>15%</b>Post-quantum security</li>
+      <li style="--c:oklch(76% .07 165)"><b>15%</b>Income and cash</li>
+    </ul>
+    <div class="alloc-nums" role="list">
+      <div role="listitem"><b>8.3%</b><span>expected yearly return</span></div>
+      <div role="listitem"><b>15%</b><span>expected volatility</span></div>
+      <div role="listitem"><b>24</b><span>instruments, no stock above 6%</span></div>
+      <div role="listitem"><b>0%</b><span>crypto, after testing it</span></div>
+    </div>
+    <p class="alloc-note">★ Our distinctive thesis. Market data up to 4 December 2026.</p>
+  </div>
+  <div class="cols">
+    <div><p class="desc" data-words>The challenge: build a €10 million portfolio for a semi-institutional investor, then defend it in three minutes in front of a jury. Our answer stood on a thesis the other teams didn’t have, and on being honest about its limits. Out of 36 teams we reached the final eight, and finished on the podium, third.</p>
+      <div class="gave"><p>What it took</p><ul><li>Teamwork</li><li>Market research</li><li>Portfolio modelling</li><li>Risk analysis</li><li>Pitching</li></ul></div></div>
+    <dl class="facts">
+      <div><dt>The thesis</dt><dd data-words>On 2 December the NSA urged a move to post-quantum cryptography: a risk for Bitcoin, years of spending for cybersecurity.</dd></div>
+      <div><dt>The process</dt><dd data-words>The month’s news became ten forecasts in a Black-Litterman model. The model, not us, set the weights.</dd></div>
+      <div><dt>The proof</dt><dd data-words>Backtest, an out-of-sample test, two Monte Carlo simulations and ten stress tests.</dd></div>
+      <div><dt>The honesty</dt><dd data-words>We kept past returns and forecasts apart, and tested even our own doubts about crypto.</dd></div>
+    </dl>
+  </div>
+  <details class="making"><summary>How we made it</summary><div>
+    <div class="nums" role="list">
+      <div class="num" role="listitem"><b>Top 8</b><span>of 36 teams, chosen for the final</span></div>
+      <div class="num" role="listitem"><b>3rd</b><span>place on the podium</span></div>
+      <div class="num" role="listitem"><b>−20.7%</b><span>replaying the COVID crash, against −26.1% for the MSCI World</span></div>
+      <div class="num" role="listitem"><b>10</b><span>stress tests, from the 2022 rate shock to a quantum attack</span></div>
+    </div>
+    <div class="brief"><h3>The brief</h3><div>
+      <p>The Financial Hackathon, run in Milan by Finanz, Witzard, Scalable Capital and New York Fellowship. The mandate: €10 million for a semi-institutional investor who already has a diversified core, so this is the dynamic part. Shares, bond ETFs, commodity ETCs and crypto were allowed; equity ETFs, derivatives, short selling and leverage were not. One question to answer: would you trust this team with €10 million?</p>
+      <p>We were a team of three, Team Umani. Our pitch stood on three things: a thesis built on that month’s news, a process that turns news into numbers, and honesty about what the numbers can and cannot promise. We reached the final eight, pitched to the jury and finished third.</p>
+    </div></div>
+    <section class="process" aria-labelledby="pr-fin"><h3 id="pr-fin">From the news to the weights</h3><ol class="steps">
+      <li><h4>Universe</h4><p>29 candidates in four asset classes, picked from the macro themes.</p></li>
+      <li><h4>Data</h4><p>361 weeks of prices, January 2020 to December 2026, all in euros.</p></li>
+      <li><h4>Risk</h4><p>Two ways of measuring it, one for the long run and one for the current market.</p></li>
+      <li><h4>Black-Litterman</h4><p>The news becomes ten forecasts, each with an explicit level of confidence.</p></li>
+      <li><h4>Optimisation</h4><p>The best return for the risk, within limits: volatility up to 16%, one stock up to 6%, one theme up to 18%.</p></li>
+      <li><h4>Validation</h4><p>Backtest, walk-forward test, two Monte Carlo simulations and ten stress tests.</p></li>
+    </ol></section>
+  </div></details>
+</article><article class="piece" id="w-audi" data-bg="oklch(17% .025 20)" data-theme="dark" aria-labelledby="w-audi-t">
   <p class="status"><b>Top 10 team</b>H-ACK Audi, Co-Design the Future, H-FARM, 2026</p>
   <h3 id="w-audi-t" data-words>Audi Match</h3>
   <p class="sub" data-words>What if choosing a car were as easy as a swipe?</p>
@@ -749,7 +830,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <ol class="path">
     <li><div class="side"><time>2021 – 2025</time><span class="logotile"><picture><source srcset="img/hfarm-school.webp" type="image/webp"><img class="pathlogo" src="img/hfarm-school.png" width="360" height="245" alt="H-FARM International School logo" loading="lazy"></picture></span></div><div><h3 data-words>H-FARM International School</h3><p data-words>International Baccalaureate, specialising in Business Management &amp; Economics.</p><p class="more" data-words>Business projects, research and teamwork in an international class, where my interest in entrepreneurship, strategy and innovation started.</p><figure class="pathpic"><img src="img/diploma.jpg" width="600" height="800" alt="Andrea in cap and gown, smiling, on graduation day" loading="lazy"><figcaption>Graduation day, IB Diploma, 2025</figcaption></figure></div></li>
     <li><div class="side"><time>2025 – now</time><span class="logotile"><picture><source srcset="img/hfarm-college.webp" type="image/webp"><img class="pathlogo" src="img/hfarm-college.png" width="300" height="276" alt="H-FARM College logo" loading="lazy"></picture></span></div><div><h3 data-words>H-FARM College</h3><p data-words>Bachelor’s in Business Creation &amp; Entrepreneurship, second year.</p><div class="years"><div class="yr"><h4>Year one <span>Done</span></h4><ul><li>Mathematics for Business</li><li>Principles of Finance and Accounting</li><li>Statistics</li><li>Principles of Marketing</li><li>Principles of Economics</li><li>Management Principles</li></ul><p class="yr-sub">Enhancing courses</p><ul><li>Project Management</li><li>Entrepreneurship</li></ul></div><div class="yr cur"><h4>Year two <span>In progress</span></h4><ul><li>Big Data and AI in Business</li><li>Introductory Cybersecurity</li><li>Data-Driven Decision Making</li></ul><p class="yr-sub">Enhancing course</p><ul><li>Data Management with Python</li></ul></div></div></div></li>
-    <li><time>2026</time><div><h3 data-words>This portfolio</h3><p data-words>Six works made with AI, and two new ones every month.</p><span class="tag">Growing</span></div></li>
+    <li><time>2026</time><div><h3 data-words>This portfolio</h3><p data-words>Seven works, and two new ones every month.</p><span class="tag">Growing</span></div></li>
   </ol>
 </div></section>
 
