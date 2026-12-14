@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Andrea Miglioranza, una mostra in nove stanze</title>
+<title>Andrea Miglioranza, una mostra in dieci stanze</title>
 <meta name="description" content="Portfolio di Andrea Miglioranza, studente di business che fa marketing con l’intelligenza artificiale: siti scroll-film per Extillo Gin, POP Energy e MIXCRAFT, un video di proposta commerciale e un assistente showroom per Cattelan Italia, e un agente vocale che risponde al telefono per SGD Group.">
 <meta name="theme-color" content="#fafafa">
 <link rel="canonical" href="https://www.andreamiglioranza.com/it/">
@@ -132,6 +132,17 @@ main{overflow-x:clip}
 
 /* Room 3: work */
 .work{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-bottom:4vh}
+.room-lede{margin:-10px auto clamp(34px,6vh,60px);max-width:46ch;text-align:center;font-size:clamp(18px,1.6vw,22px);line-height:1.45;color:var(--muted)}
+.wins-big{list-style:none;margin:0 0 clamp(48px,9vh,100px);padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.wins-big a{height:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:clamp(24px,3vw,40px);border-radius:26px;background:#fff;border:1px solid rgba(33,38,77,.12);text-decoration:none;color:inherit;box-shadow:0 1px 0 rgba(33,38,77,.04),0 30px 60px -40px rgba(33,38,77,.45);transition:transform .25s,box-shadow .25s}
+.wins-big a:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(33,38,77,.04),0 36px 70px -40px rgba(33,38,77,.55)}
+.wins-big .place{font-size:clamp(68px,8.6vw,128px);line-height:.88;font-weight:700;letter-spacing:-.055em;color:#a8642c}
+.wins-big .place.blue{color:var(--accent)}
+.wins-big .place sup{font-size:.38em;letter-spacing:-.02em;vertical-align:.95em;margin-left:.04em}
+.wins-big strong{font-size:clamp(19px,1.6vw,23px);line-height:1.2;font-weight:680;color:#21264d;letter-spacing:-.015em}
+.wins-big .meta{font-size:15px;color:var(--muted);line-height:1.45}
+.wins-big .go{margin-top:auto;padding-top:8px;font-size:15px;font-weight:600;color:var(--fg)}
+@media (max-width:700px){.wins-big{grid-template-columns:1fr}}
 .inroom{position:sticky;top:96px;align-self:start}
 .inroom p{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
 .inroom ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
@@ -441,11 +452,11 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <div class="tr"><nav class="pill lang" aria-label="Lingua"><a href="/" lang="en" hreflang="en">EN</a><a href="/it/" lang="it" hreflang="it" aria-current="true">IT</a></nav>
   <button type="button" class="pill hurry" id="hurry" aria-haspopup="dialog" aria-controls="index"><i></i>Vai di fretta?</button></div>
 </header>
-<nav class="rail" aria-label="Stanze"><ol><li><a href="#hello" data-room="hello"><span><b>01</b>Ciao</span></a></li><li><a href="#approach" data-room="approach"><span><b>02</b>Passioni</span></a></li><li><a href="#work" data-room="work"><span><b>03</b>Progetti</span></a></li><li><a href="#assistant" data-room="assistant"><span><b>04</b>Assistente</span></a></li><li><a href="#calls" data-room="calls"><span><b>05</b>Chiamate</span></a></li><li><a href="#path" data-room="path"><span><b>06</b>Percorso</span></a></li><li><a href="#tools" data-room="tools"><span><b>07</b>Strumenti</span></a></li><li><a href="#other" data-room="other"><span><b>08</b>Altri lavori</span></a></li><li><a href="#card" data-room="card"><span><b>09</b>Biglietto</span></a></li></ol></nav>
+<nav class="rail" aria-label="Stanze"><ol><li><a href="#hello" data-room="hello"><span><b>01</b>Ciao</span></a></li><li><a href="#approach" data-room="approach"><span><b>02</b>Passioni</span></a></li><li><a href="#results" data-room="results"><span><b>03</b>Risultati</span></a></li><li><a href="#work" data-room="work"><span><b>04</b>Progetti</span></a></li><li><a href="#assistant" data-room="assistant"><span><b>05</b>Assistente</span></a></li><li><a href="#calls" data-room="calls"><span><b>06</b>Chiamate</span></a></li><li><a href="#path" data-room="path"><span><b>07</b>Percorso</span></a></li><li><a href="#tools" data-room="tools"><span><b>08</b>Strumenti</span></a></li><li><a href="#other" data-room="other"><span><b>09</b>Altri lavori</span></a></li><li><a href="#card" data-room="card"><span><b>10</b>Biglietto</span></a></li></ol></nav>
 <div class="index" id="index" role="dialog" aria-modal="true" aria-labelledby="index-h"><div class="sheet">
   <button type="button" class="x" id="index-x">Chiudi</button>
-  <h2 id="index-h">Vai di fretta?</h2><p>Nove stanze. Vai dritto a quella che ti serve.</p>
-  <ol><li><a href="#hello"><b>01</b><span>Ciao<small>Chi sono e cosa faccio oggi</small></span></a></li><li><a href="#approach"><b>02</b><span>Passioni<small>AI, marketing, film, automazioni e finanza</small></span></a></li><li><a href="#work"><b>03</b><span>Progetti<small>Hackathon, siti, animazioni e un film</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistente<small>La parte 2 della proposta Cattelan, da provare</small></span></a></li><li><a href="#calls"><b>05</b><span>Chiamate<small>Un agente vocale che risponde al telefono</small></span></a></li><li><a href="#path"><b>06</b><span>Percorso<small>Scuola, università, lavoro</small></span></a></li><li><a href="#tools"><b>07</b><span>Strumenti<small>Con cosa realizzo i progetti</small></span></a></li><li><a href="#other"><b>08</b><span>Altri lavori<small>Extillo Gin, un sito scroll-film</small></span></a></li><li><a href="#card"><b>09</b><span>Biglietto<small>Contatti e un biglietto da portare via</small></span></a></li></ol>
+  <h2 id="index-h">Vai di fretta?</h2><p>Dieci stanze. Vai dritto a quella che ti serve.</p>
+  <ol><li><a href="#hello"><b>01</b><span>Ciao<small>Chi sono e cosa faccio oggi</small></span></a></li><li><a href="#approach"><b>02</b><span>Passioni<small>AI, marketing, film, automazioni e finanza</small></span></a></li><li><a href="#results"><b>03</b><span>Risultati<small>Un podio a Milano e una top 10 con Audi</small></span></a></li><li><a href="#work"><b>04</b><span>Progetti<small>Siti, animazioni e un film</small></span></a></li><li><a href="#assistant"><b>05</b><span>Assistente<small>La parte 2 della proposta Cattelan, da provare</small></span></a></li><li><a href="#calls"><b>06</b><span>Chiamate<small>Un agente vocale che risponde al telefono</small></span></a></li><li><a href="#path"><b>07</b><span>Percorso<small>Scuola, università, lavoro</small></span></a></li><li><a href="#tools"><b>08</b><span>Strumenti<small>Con cosa realizzo i progetti</small></span></a></li><li><a href="#other"><b>09</b><span>Altri lavori<small>Extillo Gin, un sito scroll-film</small></span></a></li><li><a href="#card"><b>10</b><span>Biglietto<small>Contatti e un biglietto da portare via</small></span></a></li></ol>
 </div></div>
 <main id="main">
 
@@ -466,7 +477,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <div class="figure" id="hang"><div class="tilt"><picture><source srcset="../img/andrea-cutout.webp" type="image/webp"><img src="../img/andrea-cutout.png" width="501" height="585" alt="Andrea Miglioranza con una t-shirt bianca, sorridente"></picture></div><span class="floor" aria-hidden="true"></span></div>
     </figure>
   </div>
-  <a class="welcome" href="#approach"><b>Benvenuto nella mia mostra.</b><span>Nove stanze, sette opere. Scorri per entrare.</span></a>
+  <a class="welcome" href="#approach"><b>Benvenuto nella mia mostra.</b><span>Dieci stanze, sette opere. Scorri per entrare.</span></a>
 </div></section>
 
 <section class="room" id="approach" data-theme="light" aria-labelledby="approach-h"><div class="wrap">
@@ -478,18 +489,20 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
     <p data-words>le automazioni che fanno la parte noiosa<small>Sempre di più costruisco flussi che si occupano del lavoro ripetitivo, così il tempo va alle idee.</small></p>
     <p data-words>la finanza e i mercati<small>Seguo i mercati e gli investimenti per passione. È per questo che sono andato a Milano, di mia iniziativa, al Financial Hackathon, e sono tornato con un podio.</small></p>
   </div>
-  <a class="after-say" href="#work"><span data-words>In questa mostra trovi alcuni dei miei progetti: la prova di cosa riesco a fare con tutto questo.</span><b class="btn">Entra nei progetti <span aria-hidden="true">↓</span></b></a>
+  <a class="after-say" href="#results"><span data-words>Prima i miei migliori risultati, poi i progetti: la prova di cosa so fare con tutto questo.</span><b class="btn">Guarda i miei risultati <span aria-hidden="true">↓</span></b></a>
 </div></section>
 
-<section class="room" id="work" data-theme="light" aria-labelledby="work-h"><div class="wrap">
-  <div class="door"><h2 id="work-h" data-words>Cosa ho realizzato?</h2></div>
+<section class="room" id="results" data-theme="light" aria-labelledby="results-h"><div class="wrap">
+  <div class="door"><h2 id="results-h" data-words>Cosa ho ottenuto?</h2></div>
+  <p class="room-lede">Due hackathon, due giurie, due finali. I miei migliori risultati finora, e il lavoro che c’è dietro.</p>
+  <ul class="wins-big">
+    <li><a href="#w-fin"><span class="place" aria-hidden="true">3<sup>°</sup></span><strong>3° posto, Financial Hackathon</strong><span class="meta">Top 3 su 36 squadre, Milano, dicembre 2026. Organizzato da Finanz, Witzard, Scalable Capital e New York Business Fellowship.</span><span class="go">Guarda Resilient Growth ↓</span></a></li>
+    <li><a href="#w-audi"><span class="place blue" aria-hidden="true">Top 10</span><strong>Top 10, H-ACK Audi</strong><span class="meta">Scelti per presentare alla giuria, H-FARM, 2026. Ospitato da Audi e H-FARM.</span><span class="go">Guarda Audi Match ↓</span></a></li>
+  </ul>
   <div class="work">
     <aside class="inroom"><nav aria-label="In questa stanza"><p>In questa stanza</p><ol>
       <li><a href="#w-fin" data-piece="w-fin"><b>01</b>Resilient Growth</a></li>
       <li><a href="#w-audi" data-piece="w-audi"><b>02</b>Audi Match</a></li>
-      <li><a href="#w-pop" data-piece="w-pop"><b>03</b>POP e MIXCRAFT</a></li>
-      <li><a href="#w-film" data-piece="w-film"><b>04</b>Cattelan, il video</a></li>
-      <li><a href="#assistant"><b>05</b>Cattelan, l’assistente</a></li>
     </ol></nav></aside>
     <div><article class="piece" id="w-fin" data-bg="oklch(21% .04 165)" data-theme="dark" aria-labelledby="w-fin-t">
   <p class="status"><b>Top 3 su 36 squadre</b>3° posto, Financial Hackathon, Milano, 11 dicembre 2026</p>
@@ -591,7 +604,21 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <li><h4>Dallo swipe alla vendita</h4><p>Dalla Match Card: prenota un test drive, contatta un consulente, apri il configuratore o esplora l’usato garantito. Il concessionario riceve una scheda per preparare la proposta.</p></li>
     </ol></section>
   </div></details>
-</article><article class="piece" id="w-pop" data-bg="oklch(30% .11 350)" data-theme="dark" aria-labelledby="w-pop-t">
+</article></div>
+  </div>
+</div></section>
+
+<section class="room" id="work" data-theme="light" aria-labelledby="work-h"><div class="wrap">
+  <div class="door"><h2 id="work-h" data-words>Cosa ho realizzato?</h2></div>
+  <p class="room-lede">I progetti che mostrano cosa so fare: siti che si scorrono come un film, film di prodotto, un assistente che vende e un agente che risponde al telefono.</p>
+  <div class="work">
+    <aside class="inroom"><nav aria-label="In questa stanza"><p>In questa stanza</p><ol>
+      <li><a href="#w-pop" data-piece="w-pop"><b>01</b>POP e MIXCRAFT</a></li>
+      <li><a href="#w-film" data-piece="w-film"><b>02</b>Cattelan, il video</a></li>
+      <li><a href="#assistant"><b>03</b>Cattelan, l’assistente</a></li>
+      <li><a href="#calls"><b>04</b>L’agente vocale</a></li>
+    </ol></nav></aside>
+    <div><article class="piece" id="w-pop" data-bg="oklch(30% .11 350)" data-theme="dark" aria-labelledby="w-pop-t">
   <p class="status"><b>Per il tuo marchio</b>Due marchi inventati, per mostrare cosa posso creare per il tuo, 2026</p>
   <h3 id="w-pop-t" data-words>Il tuo prodotto, in movimento</h3>
   <p class="sub" data-words>POP Energy e MIXCRAFT non esistono. Li ho inventati io, ai due estremi del mercato, per mostrare cosa posso fare per un marchio vero: trasformare il suo prodotto in un’animazione che le persone vogliono guardare, e poi comprare.</p>
@@ -1005,7 +1032,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   function track(){
     var mid = innerHeight * .5, here = rooms[0];
     rooms.forEach(function(r){ if (r.getBoundingClientRect().top <= mid) here = r; });
-    var hp = null; if (here.id === 'work') pieces.forEach(function(p){ var r = p.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid * .4) hp = p; });
+    var hp = null; if (here.id === 'work' || here.id === 'results') pieces.forEach(function(p){ var r = p.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid * .4) hp = p; });
     var src = hp || here, bg = src.dataset.bg || SNOW, dark = src.dataset.theme === 'dark';
     if (bg !== shownBg) { shownBg = bg; document.body.style.setProperty('--bg', bg); document.body.classList.toggle('dark', dark); if (meta) meta.content = dark ? '#16161a' : '#fafafa'; }
     if (here !== shownRoom) { shownRoom = here; Object.keys(rail).forEach(function(k){ rail[k].setAttribute('aria-current', k === here.id ? 'true' : 'false'); }); }

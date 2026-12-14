@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Andrea Miglioranza, an exhibition in nine rooms</title>
+<title>Andrea Miglioranza, an exhibition in ten rooms</title>
 <meta name="description" content="Portfolio of Andrea Miglioranza, a business student who makes marketing with AI: scroll-film websites for Extillo Gin, POP Energy and MIXCRAFT, a sales pitch video and a showroom assistant for Cattelan Italia, and a voice agent that answers the phone for SGD Group.">
 <meta name="theme-color" content="#fafafa">
 <link rel="canonical" href="https://www.andreamiglioranza.com/">
@@ -132,6 +132,17 @@ main{overflow-x:clip}
 
 /* Room 3: work */
 .work{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(24px,4vw,64px);padding-bottom:4vh}
+.room-lede{margin:-10px auto clamp(34px,6vh,60px);max-width:46ch;text-align:center;font-size:clamp(18px,1.6vw,22px);line-height:1.45;color:var(--muted)}
+.wins-big{list-style:none;margin:0 0 clamp(48px,9vh,100px);padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+.wins-big a{height:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;padding:clamp(24px,3vw,40px);border-radius:26px;background:#fff;border:1px solid rgba(33,38,77,.12);text-decoration:none;color:inherit;box-shadow:0 1px 0 rgba(33,38,77,.04),0 30px 60px -40px rgba(33,38,77,.45);transition:transform .25s,box-shadow .25s}
+.wins-big a:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(33,38,77,.04),0 36px 70px -40px rgba(33,38,77,.55)}
+.wins-big .place{font-size:clamp(68px,8.6vw,128px);line-height:.88;font-weight:700;letter-spacing:-.055em;color:#a8642c}
+.wins-big .place.blue{color:var(--accent)}
+.wins-big .place sup{font-size:.38em;letter-spacing:-.02em;vertical-align:.95em;margin-left:.04em}
+.wins-big strong{font-size:clamp(19px,1.6vw,23px);line-height:1.2;font-weight:680;color:#21264d;letter-spacing:-.015em}
+.wins-big .meta{font-size:15px;color:var(--muted);line-height:1.45}
+.wins-big .go{margin-top:auto;padding-top:8px;font-size:15px;font-weight:600;color:var(--fg)}
+@media (max-width:700px){.wins-big{grid-template-columns:1fr}}
 .inroom{position:sticky;top:96px;align-self:start}
 .inroom p{margin:0 0 10px;font-size:13.5px;color:var(--muted)}
 .inroom ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
@@ -441,11 +452,11 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   <div class="tr"><nav class="pill lang" aria-label="Language"><a href="/" lang="en" hreflang="en" aria-current="true">EN</a><a href="/it/" lang="it" hreflang="it">IT</a></nav>
   <button type="button" class="pill hurry" id="hurry" aria-haspopup="dialog" aria-controls="index"><i></i>In a hurry?</button></div>
 </header>
-<nav class="rail" aria-label="Rooms"><ol><li><a href="#hello" data-room="hello"><span><b>01</b>Hello</span></a></li><li><a href="#approach" data-room="approach"><span><b>02</b>Passions</span></a></li><li><a href="#work" data-room="work"><span><b>03</b>Work</span></a></li><li><a href="#assistant" data-room="assistant"><span><b>04</b>Assistant</span></a></li><li><a href="#calls" data-room="calls"><span><b>05</b>Calls</span></a></li><li><a href="#path" data-room="path"><span><b>06</b>Path</span></a></li><li><a href="#tools" data-room="tools"><span><b>07</b>Tools</span></a></li><li><a href="#other" data-room="other"><span><b>08</b>Other work</span></a></li><li><a href="#card" data-room="card"><span><b>09</b>Card</span></a></li></ol></nav>
+<nav class="rail" aria-label="Rooms"><ol><li><a href="#hello" data-room="hello"><span><b>01</b>Hello</span></a></li><li><a href="#approach" data-room="approach"><span><b>02</b>Passions</span></a></li><li><a href="#results" data-room="results"><span><b>03</b>Results</span></a></li><li><a href="#work" data-room="work"><span><b>04</b>Work</span></a></li><li><a href="#assistant" data-room="assistant"><span><b>05</b>Assistant</span></a></li><li><a href="#calls" data-room="calls"><span><b>06</b>Calls</span></a></li><li><a href="#path" data-room="path"><span><b>07</b>Path</span></a></li><li><a href="#tools" data-room="tools"><span><b>08</b>Tools</span></a></li><li><a href="#other" data-room="other"><span><b>09</b>Other work</span></a></li><li><a href="#card" data-room="card"><span><b>10</b>Card</span></a></li></ol></nav>
 <div class="index" id="index" role="dialog" aria-modal="true" aria-labelledby="index-h"><div class="sheet">
   <button type="button" class="x" id="index-x">Close</button>
-  <h2 id="index-h">In a hurry?</h2><p>Nine rooms. Jump to the one you need.</p>
-  <ol><li><a href="#hello"><b>01</b><span>Hello<small>Who I am and what I do now</small></span></a></li><li><a href="#approach"><b>02</b><span>Passions<small>AI, marketing, films, automations and finance</small></span></a></li><li><a href="#work"><b>03</b><span>Work<small>Hackathons, websites, animations and a film</small></span></a></li><li><a href="#assistant"><b>04</b><span>Assistant<small>Part 2 of the Cattelan proposal, live</small></span></a></li><li><a href="#calls"><b>05</b><span>Calls<small>A voice agent that answers the phone</small></span></a></li><li><a href="#path"><b>06</b><span>Path<small>School, college, work</small></span></a></li><li><a href="#tools"><b>07</b><span>Tools<small>What I make things with</small></span></a></li><li><a href="#other"><b>08</b><span>Other work<small>Extillo Gin, a scroll-film website</small></span></a></li><li><a href="#card"><b>09</b><span>Card<small>Contacts, and a card to take</small></span></a></li></ol>
+  <h2 id="index-h">In a hurry?</h2><p>Ten rooms. Jump to the one you need.</p>
+  <ol><li><a href="#hello"><b>01</b><span>Hello<small>Who I am and what I do now</small></span></a></li><li><a href="#approach"><b>02</b><span>Passions<small>AI, marketing, films, automations and finance</small></span></a></li><li><a href="#results"><b>03</b><span>Results<small>A podium in Milan and a top 10 with Audi</small></span></a></li><li><a href="#work"><b>04</b><span>Work<small>Websites, animations and a film</small></span></a></li><li><a href="#assistant"><b>05</b><span>Assistant<small>Part 2 of the Cattelan proposal, live</small></span></a></li><li><a href="#calls"><b>06</b><span>Calls<small>A voice agent that answers the phone</small></span></a></li><li><a href="#path"><b>07</b><span>Path<small>School, college, work</small></span></a></li><li><a href="#tools"><b>08</b><span>Tools<small>What I make things with</small></span></a></li><li><a href="#other"><b>09</b><span>Other work<small>Extillo Gin, a scroll-film website</small></span></a></li><li><a href="#card"><b>10</b><span>Card<small>Contacts, and a card to take</small></span></a></li></ol>
 </div></div>
 <main id="main">
 
@@ -466,7 +477,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <div class="figure" id="hang"><div class="tilt"><picture><source srcset="img/andrea-cutout.webp" type="image/webp"><img src="img/andrea-cutout.png" width="501" height="585" alt="Andrea Miglioranza in a white t-shirt, smiling"></picture></div><span class="floor" aria-hidden="true"></span></div>
     </figure>
   </div>
-  <a class="welcome" href="#approach"><b>Welcome to my exhibition.</b><span>Nine rooms, seven works. Scroll to walk in.</span></a>
+  <a class="welcome" href="#approach"><b>Welcome to my exhibition.</b><span>Ten rooms, seven works. Scroll to walk in.</span></a>
 </div></section>
 
 <section class="room" id="approach" data-theme="light" aria-labelledby="approach-h"><div class="wrap">
@@ -478,18 +489,20 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
     <p data-words>automations that do the boring part<small>More and more, I build flows that take care of repetitive work, so the time goes into the ideas.</small></p>
     <p data-words>finance and the markets<small>I follow markets and investing out of passion. It’s why I went to Milan on my own initiative for the Financial Hackathon, and came back with a podium.</small></p>
   </div>
-  <a class="after-say" href="#work"><span data-words>In this exhibition you’ll find some of my projects: proof of what I can do with all of the above.</span><b class="btn">Walk into the work <span aria-hidden="true">↓</span></b></a>
+  <a class="after-say" href="#results"><span data-words>First my best results, then the projects: proof of what I can do with all of the above.</span><b class="btn">See my results <span aria-hidden="true">↓</span></b></a>
 </div></section>
 
-<section class="room" id="work" data-theme="light" aria-labelledby="work-h"><div class="wrap">
-  <div class="door"><h2 id="work-h" data-words>What have I made?</h2></div>
+<section class="room" id="results" data-theme="light" aria-labelledby="results-h"><div class="wrap">
+  <div class="door"><h2 id="results-h" data-words>What have I achieved?</h2></div>
+  <p class="room-lede">Two hackathons, two juries, two finals. My best results so far, and the work behind them.</p>
+  <ul class="wins-big">
+    <li><a href="#w-fin"><span class="place" aria-hidden="true">3<sup>rd</sup></span><strong>3rd place, Financial Hackathon</strong><span class="meta">Top 3 of 36 teams, Milan, December 2026. Organised by Finanz, Witzard, Scalable Capital and New York Business Fellowship.</span><span class="go">See Resilient Growth ↓</span></a></li>
+    <li><a href="#w-audi"><span class="place blue" aria-hidden="true">Top 10</span><strong>Top 10 team, H-ACK Audi</strong><span class="meta">Chosen to pitch to the jury, H-FARM, 2026. Hosted by Audi and H-FARM.</span><span class="go">See Audi Match ↓</span></a></li>
+  </ul>
   <div class="work">
     <aside class="inroom"><nav aria-label="In this room"><p>In this room</p><ol>
       <li><a href="#w-fin" data-piece="w-fin"><b>01</b>Resilient Growth</a></li>
       <li><a href="#w-audi" data-piece="w-audi"><b>02</b>Audi Match</a></li>
-      <li><a href="#w-pop" data-piece="w-pop"><b>03</b>POP and MIXCRAFT</a></li>
-      <li><a href="#w-film" data-piece="w-film"><b>04</b>Cattelan, the film</a></li>
-      <li><a href="#assistant"><b>05</b>Cattelan, the assistant</a></li>
     </ol></nav></aside>
     <div><article class="piece" id="w-fin" data-bg="oklch(21% .04 165)" data-theme="dark" aria-labelledby="w-fin-t">
   <p class="status"><b>Top 3 of 36 teams</b>3rd place, Financial Hackathon, Milan, 11 December 2026</p>
@@ -591,7 +604,21 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <li><h4>From swipe to sale</h4><p>From the Match Card: book a test drive, contact a consultant, open the configurator or explore approved used cars. The dealer gets a brief to prepare the offer.</p></li>
     </ol></section>
   </div></details>
-</article><article class="piece" id="w-pop" data-bg="oklch(30% .11 350)" data-theme="dark" aria-labelledby="w-pop-t">
+</article></div>
+  </div>
+</div></section>
+
+<section class="room" id="work" data-theme="light" aria-labelledby="work-h"><div class="wrap">
+  <div class="door"><h2 id="work-h" data-words>What have I made?</h2></div>
+  <p class="room-lede">The projects that show what I can do: websites you scroll like a film, product films, an assistant that sells and an agent that answers the phone.</p>
+  <div class="work">
+    <aside class="inroom"><nav aria-label="In this room"><p>In this room</p><ol>
+      <li><a href="#w-pop" data-piece="w-pop"><b>01</b>POP and MIXCRAFT</a></li>
+      <li><a href="#w-film" data-piece="w-film"><b>02</b>Cattelan, the film</a></li>
+      <li><a href="#assistant"><b>03</b>Cattelan, the assistant</a></li>
+      <li><a href="#calls"><b>04</b>The voice agent</a></li>
+    </ol></nav></aside>
+    <div><article class="piece" id="w-pop" data-bg="oklch(30% .11 350)" data-theme="dark" aria-labelledby="w-pop-t">
   <p class="status"><b>For your brand</b>Two invented brands, to show what I can make for yours, 2026</p>
   <h3 id="w-pop-t" data-words>Your product, in motion</h3>
   <p class="sub" data-words>POP Energy and MIXCRAFT don’t exist. I invented them, at opposite ends of the market, to show what I can do for a real brand: turn its product into an animation people want to watch, and then buy.</p>
@@ -1005,7 +1032,7 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
   function track(){
     var mid = innerHeight * .5, here = rooms[0];
     rooms.forEach(function(r){ if (r.getBoundingClientRect().top <= mid) here = r; });
-    var hp = null; if (here.id === 'work') pieces.forEach(function(p){ var r = p.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid * .4) hp = p; });
+    var hp = null; if (here.id === 'work' || here.id === 'results') pieces.forEach(function(p){ var r = p.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid * .4) hp = p; });
     var src = hp || here, bg = src.dataset.bg || SNOW, dark = src.dataset.theme === 'dark';
     if (bg !== shownBg) { shownBg = bg; document.body.style.setProperty('--bg', bg); document.body.classList.toggle('dark', dark); if (meta) meta.content = dark ? '#16161a' : '#fafafa'; }
     if (here !== shownRoom) { shownRoom = here; Object.keys(rail).forEach(function(k){ rail[k].setAttribute('aria-current', k === here.id ? 'true' : 'false'); }); }

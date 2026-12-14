@@ -541,4 +541,21 @@ IT = {
 'Constrained optimisation': 'Ottimizzazione con vincoli',
 'Stress tests': 'Stress test',
 'Yahoo Finance data': 'Dati Yahoo Finance',
+
+# results room (Dec 2026)
+'What have I achieved?': 'Cosa ho ottenuto?',
+'Two hackathons, two juries, two finals. My best results so far, and the work behind them.': 'Due hackathon, due giurie, due finali. I miei migliori risultati finora, e il lavoro che c’è dietro.',
+'Top 3 of 36 teams, Milan, December 2026. Organised by Finanz, Witzard, Scalable Capital and New York Business Fellowship.': 'Top 3 su 36 squadre, Milano, dicembre 2026. Organizzato da Finanz, Witzard, Scalable Capital e New York Business Fellowship.',
+'See Resilient Growth ↓': 'Guarda Resilient Growth ↓',
+'Chosen to pitch to the jury, H-FARM, 2026. Hosted by Audi and H-FARM.': 'Scelti per presentare alla giuria, H-FARM, 2026. Ospitato da Audi e H-FARM.',
+'See Audi Match ↓': 'Guarda Audi Match ↓',
+'The projects that show what I can do: websites you scroll like a film, product films, an assistant that sells and an agent that answers the phone.': 'I progetti che mostrano cosa so fare: siti che si scorrono come un film, film di prodotto, un assistente che vende e un agente che risponde al telefono.',
+'The voice agent': 'L’agente vocale',
+'First my best results, then the projects: proof of what I can do with all of the above.': 'Prima i miei migliori risultati, poi i progetti: la prova di cosa so fare con tutto questo.',
+'See my results': 'Guarda i miei risultati',
+'A podium in Milan and a top 10 with Audi': 'Un podio a Milano e una top 10 con Audi',
+'Websites, animations and a film': 'Siti, animazioni e un film',
+'Ten rooms. Jump to the one you need.': 'Dieci stanze. Vai dritto a quella che ti serve.',
+'Ten rooms, seven works. Scroll to walk in.': 'Dieci stanze, sette opere. Scorri per entrare.',
+'rd': '°',
 }
