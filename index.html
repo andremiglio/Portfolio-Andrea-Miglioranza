@@ -192,7 +192,10 @@ main{overflow-x:clip}
 .alloc-key li::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:3px;background:var(--c)}
 .alloc-key b{display:block;color:var(--fg);font-size:19px;font-weight:650;letter-spacing:-.02em}
 .alloc-key .mine b::after{content:" ★";color:var(--c);font-size:14px}
-.alloc-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.alloc-ac{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;margin:16px 0 0;padding-top:14px;border-top:1px dashed var(--line);font-size:14.5px;color:var(--muted)}
+.alloc-ac>span:first-child{font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.alloc-ac b{color:var(--fg);font-weight:650}
+.alloc-nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
 .alloc-nums b{display:block;font-size:clamp(26px,2.6vw,36px);line-height:1;font-weight:620;letter-spacing:-.03em}
 .alloc-nums span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
 .alloc-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
@@ -532,9 +535,11 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
       <li class="mine" style="--c:oklch(72% .17 50)"><b>15%</b>Post-quantum security</li>
       <li style="--c:oklch(76% .07 165)"><b>15%</b>Income and cash</li>
     </ul>
+    <p class="alloc-ac"><span>By asset class</span><span><b>73%</b> <span>stocks</span></span><span><b>15%</b> <span>bonds</span></span><span><b>12%</b> <span>commodities</span></span></p>
     <div class="alloc-nums" role="list">
       <div role="listitem"><b>8.3%</b><span>expected yearly return</span></div>
       <div role="listitem"><b>15%</b><span>expected volatility</span></div>
+      <div role="listitem"><b>0.39</b><span>expected Sharpe ratio</span></div>
       <div role="listitem"><b>24</b><span>instruments, no stock above 6%</span></div>
       <div role="listitem"><b>0%</b><span>crypto, after testing it</span></div>
     </div>
