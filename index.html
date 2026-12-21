@@ -914,14 +914,16 @@ button.mail-btn{border:0;font-family:inherit;cursor:pointer}
     <p data-words>Real Google reviews, read and answered in a minute.</p>
   </div></div>
   <div class="talk">
-    <div class="screen"><div class="stage film"><video src="starreply/starreply-demo.mp4" poster="starreply/poster.jpg" controls playsinline preload="metadata" aria-label="StarReply film, 30 seconds, made with an example restaurant"></video></div></div>
+    <div class="screen"><div class="stage" data-w="1280" data-h="800" data-native="1" data-mh="640px"><iframe src="https://starreply.andreamiglioranza0711.workers.dev/embed" title="StarReply, live demo: type a business and get its Google reviews answered" loading="lazy"></iframe></div></div>
     <div>
       <p class="status"><b>Live</b>Built by Andrea Miglioranza, December 2026</p>
       <h2 id="reviews-h" data-words style="margin:0;font-size:clamp(36px,4vw,60px);line-height:1;font-weight:620;letter-spacing:-.04em">What are your customers saying?</h2>
-      <p class="sub" data-words style="margin:14px 0 0;color:var(--muted);font-size:18px">Type the name of any business. StarReply finds it on Google, reads its reviews and studies its website. Then it writes a short reply to every review in the customer’s own language, a three-point plan for the owner, a WhatsApp message for the staff and Instagram posts in the brand’s colours. No account needed: try it with your own company.</p>
-      <div class="links"><a class="btn" href="https://starreply.andreamiglioranza0711.workers.dev" target="_blank" rel="noopener">Try it live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      <p class="sub" data-words style="margin:14px 0 0;color:var(--muted);font-size:18px">Type the name of your company and its city, then pick it from the list. StarReply reads its real Google reviews and studies its website, then writes a short reply to every review in the customer’s own language, highlights the problems to fix and prepares Instagram posts in the brand’s colours. It works live, in Italian, in about a minute.</p>
+      <div class="links"><a class="btn" href="https://starreply.andreamiglioranza0711.workers.dev" target="_blank" rel="noopener">Open the full version <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
     </div>
   </div>
+  <h3 class="film-sub" style="margin:0 0 4px;font-size:19px;font-weight:650;letter-spacing:-.01em">The 30-second film</h3>
+  <div class="screen" style="margin-top:14px"><div class="stage film"><video src="starreply/starreply-demo.mp4" poster="starreply/poster.jpg" controls playsinline preload="metadata" aria-label="StarReply film, 30 seconds, made with an example restaurant"></video></div></div>
   <details class="making" style="margin:0 0 6vh"><summary>How I made it</summary><div><div class="nums" role="list">
     <div class="num" role="listitem"><b>5</b><span>real reviews per business, from the official Google API</span></div>
     <div class="num" role="listitem"><b>1</b><span>AI request writes the whole analysis</span></div>

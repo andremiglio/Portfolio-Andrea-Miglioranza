@@ -613,4 +613,8 @@ IT = {
 'Claude sorts every review by mood, topic and urgency, writes the replies, the plan, the staff message and the posts.': 'Claude smista ogni recensione per umore, tema e urgenza, e scrive le risposte, il piano, il messaggio per lo staff e i post.',
 'Live and safe': 'Online e al sicuro',
 'A Cloudflare Worker keeps the keys hidden, with limits per visitor and per day. A Make automation does the same for new reviews in a sheet and emails the owner only when it matters.': "Un Cloudflare Worker tiene nascoste le chiavi, con limiti per visitatore e al giorno. Un'automazione Make fa lo stesso per le nuove recensioni in un foglio e scrive al titolare solo quando serve.",
+'StarReply, live demo: type a business and get its Google reviews answered': "StarReply, demo dal vivo: scrivi un'attività e ottieni le risposte alle sue recensioni Google",
+'Type the name of your company and its city, then pick it from the list. StarReply reads its real Google reviews and studies its website, then writes a short reply to every review in the customer’s own language, highlights the problems to fix and prepares Instagram posts in the brand’s colours. It works live, in Italian, in about a minute.': "Scrivi il nome della tua azienda e la città, poi sceglila dall'elenco. StarReply legge le sue recensioni Google vere e studia il suo sito, poi scrive una risposta breve a ogni recensione nella lingua del cliente, evidenzia i problemi da risolvere e prepara post Instagram nei colori del brand. Funziona dal vivo, in italiano, in circa un minuto.",
+'Open the full version': 'Apri la versione completa',
+'The 30-second film': 'Il film da 30 secondi',
 }
