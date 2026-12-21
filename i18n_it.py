@@ -594,7 +594,7 @@ IT = {
 'StarReply, live on the web': 'StarReply, online e da provare',
 'Every star deserves a reply.': 'Ogni stella merita una risposta.',
 'Real Google reviews, read and answered in a minute.': 'Recensioni Google vere, lette e con la risposta in un minuto.',
-'StarReply demo, 30 seconds, recorded with an example restaurant': 'Demo di StarReply, 30 secondi, registrata con un ristorante di esempio',
+'StarReply film, 30 seconds, made with an example restaurant': 'Film di StarReply, 30 secondi, con un ristorante di esempio',
 'Built by Andrea Miglioranza, December 2026': 'Realizzato da Andrea Miglioranza, dicembre 2026',
 'What are your customers saying?': 'Cosa dicono i tuoi clienti?',
 'Type the name of any business. StarReply finds it on Google, reads its reviews and studies its website. Then it writes a short reply to every review in the customer’s own language, a three-point plan for the owner, a WhatsApp message for the staff and Instagram posts in the brand’s colours. No account needed: try it with your own company.': "Scrivi il nome di un'attività qualsiasi. StarReply la trova su Google, legge le recensioni e studia il suo sito. Poi scrive una risposta breve a ogni recensione, nella lingua del cliente, un piano in tre punti per il titolare, un messaggio WhatsApp per lo staff e post Instagram nei colori del brand. Non serve un account: provalo con la tua azienda.",
