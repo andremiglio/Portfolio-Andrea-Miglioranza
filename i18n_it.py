@@ -617,4 +617,5 @@ IT = {
 'Type the name of your company and its city, then pick it from the list. StarReply reads its real Google reviews and studies its website, then writes a short reply to every review in the customer’s own language, highlights the problems to fix and prepares Instagram posts in the brand’s colours. It works live, in Italian, in about a minute.': "Scrivi il nome della tua azienda e la città, poi sceglila dall'elenco. StarReply legge le sue recensioni Google vere e studia il suo sito, poi scrive una risposta breve a ogni recensione nella lingua del cliente, evidenzia i problemi da risolvere e prepara post Instagram nei colori del brand. Funziona dal vivo, in italiano, in circa un minuto.",
 'Open the full version': 'Apri la versione completa',
 'The 30-second film': 'Il film da 30 secondi',
+'Now try it with your company': 'Ora provalo con la tua azienda',
 }
