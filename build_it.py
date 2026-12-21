@@ -44,9 +44,9 @@ out = head + body
 
 # page-level settings
 out = out.replace('<html lang="en">', '<html lang="it">', 1)
-out = re.sub(r'<title>[^<]*</title>', '<title>Andrea Miglioranza, una mostra in undici stanze</title>', out, count=1)
+out = re.sub(r'<title>[^<]*</title>', '<title>Andrea Miglioranza, una mostra in dodici stanze</title>', out, count=1)
 out = re.sub(r'<meta name="description" content="[^"]*">',
-             '<meta name="description" content="Portfolio di Andrea Miglioranza, studente di business che fa marketing con l’intelligenza artificiale: siti scroll-film per Extillo Gin, POP Energy e MIXCRAFT, un video di proposta commerciale e un assistente showroom per Cattelan Italia, e un agente vocale che risponde al telefono per SGD Group.">', out, count=1)
+             '<meta name="description" content="Portfolio di Andrea Miglioranza, studente di business che fa marketing con l’intelligenza artificiale: siti scroll-film per Extillo Gin, POP Energy e MIXCRAFT, un video di proposta commerciale e un assistente showroom per Cattelan Italia, un agente vocale che risponde al telefono per SGD Group e StarReply, uno strumento che risponde alle recensioni Google.">', out, count=1)
 out = out.replace("say('Email copied')", "say('Email copiata')")
 # link previews and canonical address for the Italian page
 out = out.replace('<link rel="canonical" href="https://www.andreamiglioranza.com/">', '<link rel="canonical" href="https://www.andreamiglioranza.com/it/">')
@@ -62,7 +62,7 @@ out = out.replace('<a href="/" lang="en" hreflang="en" aria-current="true">EN</a
 out = out.replace('aria-label="Language"', 'aria-label="Lingua"')
 out = out.replace('var SITE_LANG = \'en\'', 'var SITE_LANG = \'it\'')
 # assets live one folder up
-for d in ('img/', 'extillo/', 'scroll-film/', 'cattelan/', 'assistente/', 'giulia/', 'finance/', 'audi/'):
+for d in ('img/', 'extillo/', 'scroll-film/', 'cattelan/', 'assistente/', 'giulia/', 'finance/', 'audi/', 'starreply/'):
     out = out.replace(f'data-src="{d}', f'data-src="../{d}')
     out = out.replace(f'src="{d}', f'src="../{d}').replace(f'href="{d}', f'href="../{d}').replace(f'srcset="{d}', f'srcset="../{d}').replace(f"open('{d}", f"open('../{d}").replace(f'poster="{d}', f'poster="../{d}')
 
